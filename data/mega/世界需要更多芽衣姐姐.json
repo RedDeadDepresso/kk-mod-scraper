@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-23T00:13:16",
- "count": 42,
+ "generated": "2026-11-28T14:36:24",
+ "count": 43,
  "guids": {
   "A-fan.Custom_underwear": {
    "1.0": [
@@ -59,6 +59,11 @@
   "Alvarna.ClothingSet5": {
    "1.0": [
     "https://mega.nz/folder/NHMxVKjJ#THpfm80ubnZhKXcPgquo0A/file/pDNxTTyS"
+   ]
+  },
+  "Az.Shader.Standard": {
+   "5.4.0": [
+    "https://mega.nz/folder/NHMxVKjJ#THpfm80ubnZhKXcPgquo0A/file/FDsjnKLJ"
    ]
   },
   "HarvexARC.MatCapShader": {
