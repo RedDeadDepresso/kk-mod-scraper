@@ -61,7 +61,7 @@ func TestMapZip(t *testing.T) {
 		"dup.in.056":                    "https://pixeldrain.com/api/file/CMFYyfJ3/info/zip/Dup&Name.zipmod",
 	}
 	for g, u := range want {
-		if got := idx[g]; len(got) != 1 || got[0] != u {
+		if got := idx[g][unknownVersion]; len(got) != 1 || got[0] != u {
 			t.Errorf("%s: got %v want %s", g, got, u)
 		}
 	}
@@ -208,5 +208,29 @@ func TestListLinks(t *testing.T) {
 	}
 	if len(readIndexGuids(out)["[moonlight]Koshmar_hair"][unknownVersion]) != 1 {
 		t.Error("entries were lost while the list page was down")
+	}
+}
+
+func TestVersionFromFileName(t *testing.T) {
+	for name, want := range map[string]string{
+		"[Grafko]!Warning Item.zipmod":                             unknownVersion,
+		"[MrDelegado] HoneyLemonHelmetGlass v1.0.zipmod":           "1.0",
+		"[Frankme]Castorice headmod lessblendshapes-v1.2.zipmod":   "1.2",
+		"[Raguro] Gundam PB Skirt v1.0_m.zipmod":                   "1.0",
+		"[wx123456] Freya Academy v1.0_m.zipmod":                   "1.0",
+		"[Kodoki] Kodoki March 2023 3DSE v1.zipmod":                "1",
+		"[AgiShark] GSPoses 201_250 for CharaStudio v0.9.1.zipmod": "0.9.1",
+		"Augh_Fat_Chicks_v1.0.1.zipmod":                            "1.0.1",
+		"[Quokka]Kimono Dress Top Open 1.0.zipmod":                 "1.0",
+		"[World]Rudoiph Bodysuitv1.1_m.zipmod":                     "1.1",
+		"[Cetol] SeoV1.01.zipmod":                                  "1.01",
+		"[2025.01.25]Curve_Slient_Voice.zipmod":                    unknownVersion,
+		"[2025.11.27]AK12 泳衣 005.zipmod":                           unknownVersion,
+		"[v2 Studio] Dress v1.3.zipmod":                            "1.3",
+		"pama00_ACC.zip":                                           unknownVersion,
+	} {
+		if got := versionFromFileName(name); got != want {
+			t.Errorf("versionFromFileName(%q) = %q, want %q", name, got, want)
+		}
 	}
 }

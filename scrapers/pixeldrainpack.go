@@ -32,8 +32,9 @@ package scrapers
 //	                                      /u/ links are used), and/or
 //	config/forum-packs/links.txt          extra links, one per line (# comments allowed)
 //
-// Output: data/pixeldrain/Forum Mod Packs.json (every GUID under the version "unknown", as the
-// mod list has no versions), merged into mod.json with the other
+// Output: data/pixeldrain/Forum Mod Packs.json (the version of each file is read from its file
+// name, "[Author] Name v1.2.zipmod" -> "1.2"; a name without one goes under "unknown", as the
+// mod list has no version field), merged into mod.json with the other
 // Pixeldrain indexes by the Pages workflow. /u/ links (one zip) and /l/ links (a list of zips) are handled.
 
 import (
@@ -277,11 +278,58 @@ func packsOf(entries []zipEntry) []int {
 	return packs
 }
 
-// mapZip turns the entries of one zip into guid -> URLs. unmatched lists the mod files whose
-// GUID the list doesn't know.
-func mapZip(id string, entries []zipEntry, ml *modList) (index map[string][]string, unmatched []string, packs []int) {
+// modVersionRe finds a version in a mod's file name: "v1.0", "V1.2.3", "ver.1.0", "version 2"
+// after a separator (space, _, -, ., brackets) or glued to a word when it is dotted
+// ("Bodysuitv1.1"), or a bare dotted number that ends the name ("Naginata B 1.0.zipmod").
+// Dates such as "[2025.08.20]" and numbers inside names ("AK12", "3DSE") are not versions.
+var (
+	modVersionLabelRe = regexp.MustCompile(`(?i)(?:^|[\s_\-.(\[+])(?:v|ver|version)[\s._]?(\d+(?:[.,]\d+)*[a-z]?\d*\+*)(?:$|[\s_\-)\]+])`)
+	modVersionGluedRe = regexp.MustCompile(`(?i)[a-z]v\.?(\d+(?:\.\d+)+)(?:$|[\s_\-)\]+])`)
+	modVersionTrailRe = regexp.MustCompile(`[\s_](\d+(?:\.\d+)+)$`)
+)
+
+// versionFromFileName returns the version written in a mod's file name, or unknownVersion.
+// The extension (.zipmod / .zip) is ignored; a suffix like "_m" after the version is too.
+func versionFromFileName(name string) string {
+	base := strings.TrimSpace(name)
+	for _, ext := range []string{".zipmod", ".zip"} {
+		if strings.HasSuffix(strings.ToLower(base), ext) {
+			base = base[:len(base)-len(ext)]
+			break
+		}
+	}
+	// A dot that ends a version ("v1.0.") belongs to the extension.
+	base = strings.TrimRight(base, ".")
+	// Take the last match: a name like "[v2 Studio] Dress v1.0" is about the dress.
+	var found string
+	for _, re := range []*regexp.Regexp{modVersionLabelRe, modVersionGluedRe, modVersionTrailRe} {
+		pos := 0
+		for pos <= len(base) {
+			loc := re.FindStringSubmatchIndex(base[pos:])
+			if loc == nil {
+				break
+			}
+			found = base[pos+loc[2] : pos+loc[3]]
+			// Step past the version only, so a following separator can start the next match.
+			pos += loc[3]
+		}
+		if found != "" {
+			break
+		}
+	}
+	found = strings.ReplaceAll(strings.TrimRight(found, ".,"), ",", ".")
+	if found == "" {
+		return unknownVersion
+	}
+	return found
+}
+
+// mapZip turns the entries of one zip into guid -> version -> URLs. The version is the one in
+// the mod's file name (see versionFromFileName), or "unknown". unmatched lists the mod files
+// whose GUID the list doesn't know.
+func mapZip(id string, entries []zipEntry, ml *modList) (index guidIndex, unmatched []string, packs []int) {
 	packs = packsOf(entries)
-	index = map[string][]string{}
+	index = guidIndex{}
 	for _, e := range entries {
 		base := path.Base(e.Path)
 		if !isZipmodName(base) || e.Size <= 0 {
@@ -292,7 +340,11 @@ func mapZip(id string, entries []zipEntry, ml *modList) (index map[string][]stri
 			unmatched = append(unmatched, e.Path)
 			continue
 		}
-		index[guid] = append(index[guid], zipEntryURL(id, e.Path))
+		v := versionFromFileName(base)
+		if index[guid] == nil {
+			index[guid] = map[string][]string{}
+		}
+		index[guid][v] = append(index[guid][v], zipEntryURL(id, e.Path))
 	}
 	return index, unmatched, packs
 }
@@ -625,7 +677,7 @@ func buildPackIndex(dir, modlistPath, out, cachePath string, full bool, maxURLs 
 	}
 
 	// Step 2: list each zip (unless the cache has it) and map its files to GUIDs.
-	index := map[string][]string{}
+	index := guidIndex{}
 	totalFiles, totalMatched, relisted := 0, 0, 0
 	for _, t := range targets {
 		f, id := t.packFile, t.ID
@@ -675,9 +727,14 @@ func buildPackIndex(dir, modlistPath, out, cachePath string, full bool, maxURLs 
 		newCache.Zips[id] = packCacheEntry{Size: f.Size, DateUpload: f.DateUpload, Entries: entries}
 		part, unmatched, packs := mapZip(id, entries, ml)
 		n := 0
-		for g, urls := range part {
-			index[g] = append(index[g], urls...)
-			n += len(urls)
+		for g, versions := range part {
+			if index[g] == nil {
+				index[g] = map[string][]string{}
+			}
+			for v, urls := range versions {
+				index[g][v] = append(index[g][v], urls...)
+				n += len(urls)
+			}
 		}
 		totalFiles += n + len(unmatched)
 		totalMatched += n
@@ -696,17 +753,24 @@ func buildPackIndex(dir, modlistPath, out, cachePath string, full bool, maxURLs 
 	slog.Info("Zips listed", "source", pixeldrainKind, "zips", len(targets), "listed_again", relisted, "from_cache", len(newCache.Zips)-relisted)
 
 	// A zip that could not be read keeps its old entries, so one bad moment doesn't drop it.
-	for g := range prev {
-		for _, u := range prev.flatURLs(g) {
-			for _, id := range failed {
-				if strings.Contains(u, "/file/"+id+"/info/zip/") {
-					index[g] = append(index[g], u)
+	for g, versions := range prev {
+		for v, urls := range versions {
+			for _, u := range urls {
+				for _, id := range failed {
+					if strings.Contains(u, "/file/"+id+"/info/zip/") {
+						if index[g] == nil {
+							index[g] = map[string][]string{}
+						}
+						index[g][v] = append(index[g][v], u)
+					}
 				}
 			}
 		}
 	}
-	for g, urls := range index {
-		index[g] = dedupeCap(urls, maxURLs)
+	for _, versions := range index {
+		for v, urls := range versions {
+			versions[v] = dedupeCap(urls, maxURLs)
+		}
 	}
 	if len(index) == 0 && failures > 0 {
 		return 0, failures // nothing new and nothing to keep: leave the file alone
@@ -716,8 +780,8 @@ func buildPackIndex(dir, modlistPath, out, cachePath string, full bool, maxURLs 
 			newGuids++
 		}
 	}
-	// The mod list gives no versions, so all URLs of a GUID go under "unknown".
-	wrote, err := writeIndex(out, withVersion(index, unknownVersion))
+	// The mod list has no version field: the version comes from each file's name, else "unknown".
+	wrote, err := writeIndex(out, index)
 	if err != nil {
 		slog.Error("Could not write the index", "path", out, "err", err)
 		return 0, failures + 1

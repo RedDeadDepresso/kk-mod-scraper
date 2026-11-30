@@ -79,7 +79,7 @@ func TestMapZipMangled(t *testing.T) {
 	idx, unmatched, _ := mapZip("ZZZ", entries, ml)
 	// The URL keeps the mangled name, as Pixeldrain's own URLs do.
 	want := "https://pixeldrain.com/api/file/ZZZ/info/zip/G11-%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%CA%BC%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD.zipmod"
-	if got := idx["[moonlight]G11-常服"]; len(got) != 1 || got[0] != want {
+	if got := idx["[moonlight]G11-常服"][unknownVersion]; len(got) != 1 || got[0] != want {
 		t.Errorf("got %v, want %s", got, want)
 	}
 	if len(unmatched) != 1 || unmatched[0] != "[ֽ��]��.zipmod" {
