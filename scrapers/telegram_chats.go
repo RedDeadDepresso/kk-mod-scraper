@@ -6,9 +6,10 @@ package scrapers
 // index); it reads the chats themselves, so it works for chats nobody has indexed.
 //
 // How it works, per chat listed in config/telegram.json:
-//  1. messages.search with the "documents" filter lists every message that carries a file; only
-//     .zipmod and .zip names are kept. A file that was forwarded or reposted several times in
-//     the chat is listed once, under its oldest message.
+//  1. messages.search (the "documents" filter, with the name queries ".zip" and ".zipmod", which
+//     Telegram matches separately: ".zip" does not find ".zipmod" files) lists the messages that
+//     carry such a file; only .zipmod and .zip names are kept. A file that was forwarded or
+//     reposted several times in the chat is listed once, under its oldest message.
 //  2. The listing's change signature is the file's size and the message date, exactly like the
 //     other hosts, so files that were read before are not read again (cache/telegram/<chat>.json).
 //  3. For every new file the GUID and version are read with a few small upload.getFile requests
@@ -49,6 +50,7 @@ import (
 	"net/url"
 	"os"
 	"os/signal"
+	"sort"
 	"strconv"
 	"strings"
 	"sync"
@@ -366,40 +368,57 @@ func tgcMessages(res tg.MessagesMessagesClass) []tg.MessageClass {
 	return nil
 }
 
-// listDocuments returns every message of the chat that carries a file, newest first. Only
-// those are asked for (the "documents" search filter), so a big chat full of photos and text
-// costs far fewer requests than reading its whole history.
+// tgcQueries are the file-name searches run on every chat, one after the other. Telegram
+// matches them against the names of files; ".zip" does not match ".zipmod" files, so both are
+// needed. tgcZip still checks the extension of every result.
+var tgcQueries = []string{".zip", ".zipmod"}
+
+// listDocuments returns the messages of the chat whose file name matches one of tgcQueries,
+// newest first, each message once. Only those are asked for (the "documents" filter plus a
+// name search), so a big chat full of photos, text and other files costs far fewer requests
+// than reading its whole history.
 func (p *tgcProvider) listDocuments(peer tg.InputPeerClass, title string) ([]*tg.Message, error) {
+	seen := map[int]bool{}
 	var out []*tg.Message
-	offsetID := 0
-	for page := 1; ; page++ {
-		res, err := p.api.MessagesSearch(p.ctx, &tg.MessagesSearchRequest{
-			Peer:     peer,
-			Filter:   &tg.InputMessagesFilterDocument{},
-			OffsetID: offsetID,
-			Limit:    100,
-		})
-		if err != nil {
-			return nil, err
-		}
-		batch := tgcMessages(res)
-		next := 0
-		for _, mc := range batch {
-			if m, ok := mc.(*tg.Message); ok {
-				out = append(out, m)
+	for _, q := range tgcQueries {
+		offsetID := 0
+		for page := 1; ; page++ {
+			res, err := p.api.MessagesSearch(p.ctx, &tg.MessagesSearchRequest{
+				Peer:     peer,
+				Q:        q,
+				Filter:   &tg.InputMessagesFilterDocument{},
+				OffsetID: offsetID,
+				Limit:    100,
+			})
+			if err != nil {
+				return nil, fmt.Errorf("searching for %q: %w", q, err)
+			}
+			next := 0
+			for _, mc := range tgcMessages(res) {
+				m, ok := mc.(*tg.Message)
+				if !ok {
+					continue
+				}
 				if next == 0 || m.ID < next {
 					next = m.ID
 				}
+				if !seen[m.ID] {
+					seen[m.ID] = true
+					out = append(out, m)
+				}
+			}
+			if next == 0 || (offsetID != 0 && next >= offsetID) {
+				break // empty page (or no progress): that was the last one
+			}
+			offsetID = next
+			if page%50 == 0 {
+				slog.Info("Reading a Telegram chat", "source", telegramKind, "chat", title, "query", q, "files_seen", len(out))
 			}
 		}
-		if next == 0 || (offsetID != 0 && next >= offsetID) {
-			return out, nil // empty page (or no progress): that was the last one
-		}
-		offsetID = next
-		if page%50 == 0 {
-			slog.Info("Reading a Telegram chat", "source", telegramKind, "chat", title, "files_seen", len(out))
-		}
 	}
+	// The two searches are merged, so put the result back in newest-first order.
+	sort.Slice(out, func(i, j int) bool { return out[i].ID > out[j].ID })
+	return out, nil
 }
 
 // probe reads the GUID and version of the zip in one listed message.
