@@ -101,6 +101,7 @@ func sources() []source {
 		{"mediafire", func() (int, int) { return scrapers.RunMediaFire(runArgs()) }},
 		{"catbox", func() (int, int) { return scrapers.RunCatbox(runArgs()) }},
 		{"gofile", func() (int, int) { return scrapers.RunGofile(runArgs()) }},
+		{"telegram", func() (int, int) { return scrapers.RunTelegram(runArgs()) }}, // chats of config/telegram.json
 	}
 }
 

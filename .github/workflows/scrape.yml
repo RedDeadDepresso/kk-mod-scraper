@@ -32,10 +32,21 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
 
+      # Telegram login for the chats of config/telegram.json (see the comment at the top of
+      # scrapers/telegram_chats.go). Without the secret the telegram source fails with "not
+      # logged in" when chats are configured, and is skipped when none are.
+      - name: Restore Telegram session
+        env:
+          TELEGRAM_SESSION: ${{ secrets.TELEGRAM_SESSION }}
+        run: |
+          if [ -n "$TELEGRAM_SESSION" ]; then
+            echo "$TELEGRAM_SESSION" | base64 -d | tar xzf -
+          fi
+
       - name: Run scraper
         env:
           # Which sources to run: a comma separated list of koikatsucards, betterrepack, mega,
-          # drive, pixeldrain, dropbox, mediafire, catbox, gofile. Set it as a repository variable (Settings > Secrets and variables > Actions >
+          # drive, pixeldrain, dropbox, mediafire, catbox, gofile, telegram. Set it as a repository variable (Settings > Secrets and variables > Actions >
           # Variables > SCRAPE_SOURCES) to switch sources on and off without editing code.
           # Empty or unset = all of them.
           SCRAPE_SOURCES: ${{ vars.SCRAPE_SOURCES }}

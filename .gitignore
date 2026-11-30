@@ -34,3 +34,6 @@ go.work.sum
 # downloaded from kk-author-scraper on every run, never committed
 cache/bepis/
 cache/pixiv/
+
+# Telegram login session (secret)
+telegram_session/
