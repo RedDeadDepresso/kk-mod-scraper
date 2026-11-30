@@ -256,6 +256,6 @@ func commitMessage(results []result) string {
 	case 1:
 		return fmt.Sprintf("Update data (%d new mods from %s)", total, names[0])
 	default:
-		return fmt.Sprintf("Update data (%d new mods, %s)", total, strings.Join(parts, ", "))
+		return fmt.Sprintf("Update data (%d new mods: %s)", total, strings.Join(parts, ", "))
 	}
 }
