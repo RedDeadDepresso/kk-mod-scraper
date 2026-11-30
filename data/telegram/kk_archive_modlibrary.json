@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T09:08:45",
- "count": 1736,
+ "generated": "2026-11-30T09:11:30",
+ "count": 1867,
  "guids": {
   "1010Lovely": {
    "unknown": [
@@ -736,6 +736,7 @@
   },
   "BeachScene": {
    "0.1": [
+    "https://t.me/KK_archive_modlibrary/275",
     "https://t.me/KK_archive_modlibrary/223"
    ]
   },
@@ -832,6 +833,11 @@
   "Cz_Hakama": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/1215"
+   ]
+  },
+  "Cz_Hina_cardigan": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2710"
    ]
   },
   "Cz_Hiromi_Dress": {
@@ -1163,6 +1169,11 @@
   "Evaan.Katherine.Mod": {
    "v2.0": [
     "https://t.me/KK_archive_modlibrary/1226"
+   ]
+  },
+  "Evaan.Nagatoro.Mod": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2731"
    ]
   },
   "Evaan.NierAutomata": {
@@ -1568,6 +1579,16 @@
     "https://t.me/KK_archive_modlibrary/2517"
    ]
   },
+  "Istia_umahair01": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2741"
+   ]
+  },
+  "Istia_umahair02": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2742"
+   ]
+  },
   "JacketCollar": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/1466"
@@ -1661,6 +1682,16 @@
     "https://t.me/KK_archive_modlibrary/2272"
    ]
   },
+  "Koimas.346pro": {
+   "v4.2": [
+    "https://t.me/KK_archive_modlibrary/2704"
+   ]
+  },
+  "Koimas.im@s_dresses": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2706"
+   ]
+  },
   "Koodu.MechaFix": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/1577"
@@ -1711,9 +1742,379 @@
     "https://t.me/KK_archive_modlibrary/2628"
    ]
   },
+  "Ktan_Anastasia_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2711"
+   ]
+  },
+  "Ktan_Anzu_2_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2629"
+   ]
+  },
+  "Ktan_Anzu_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2712"
+   ]
+  },
   "Ktan_Anzu_dress_S": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/2630"
+   ]
+  },
+  "Ktan_Arisu_2_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2631"
+   ]
+  },
+  "Ktan_Arisu_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2713"
+   ]
+  },
+  "Ktan_Asuka_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2714"
+   ]
+  },
+  "Ktan_Chihiro_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2632"
+   ]
+  },
+  "Ktan_Chiyo_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2633"
+   ]
+  },
+  "Ktan_Chiyo_head": {
+   "0.9": [
+    "https://t.me/KK_archive_modlibrary/2634"
+   ]
+  },
+  "Ktan_Fumika_3_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2635"
+   ]
+  },
+  "Ktan_Fumika_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2636"
+   ]
+  },
+  "Ktan_Fumika_dress_2": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2715"
+   ]
+  },
+  "Ktan_Fumika_head": {
+   "0.9": [
+    "https://t.me/KK_archive_modlibrary/2637"
+   ]
+  },
+  "Ktan_Haru_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2716"
+   ]
+  },
+  "Ktan_Hayate_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2717"
+   ]
+  },
+  "Ktan_Hinako_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2638"
+   ]
+  },
+  "Ktan_Kanako_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2640"
+   ]
+  },
+  "Ktan_Karen_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2641"
+   ]
+  },
+  "Ktan_Karin_dress": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2718"
+   ]
+  },
+  "Ktan_Kotoka_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2642"
+   ]
+  },
+  "Ktan_Koume_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2719"
+   ]
+  },
+  "Ktan_Kozue_2_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2643"
+   ]
+  },
+  "Ktan_Kozue_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2644"
+   ]
+  },
+  "Ktan_Kyoko_dress": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2720"
+   ]
+  },
+  "Ktan_MS_Tomoka_2_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2655"
+   ]
+  },
+  "Ktan_MS__Tomoka_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2723"
+   ]
+  },
+  "Ktan_Makino_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2645"
+   ]
+  },
+  "Ktan_Mayu_2_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2646"
+   ]
+  },
+  "Ktan_Mayu_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2647"
+   ]
+  },
+  "Ktan_Mika_2_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2648"
+   ]
+  },
+  "Ktan_Mika_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2721"
+   ]
+  },
+  "Ktan_Miku_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2649"
+   ]
+  },
+  "Ktan_Minami_2_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2650"
+   ]
+  },
+  "Ktan_Minami_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2651"
+   ]
+  },
+  "Ktan_Mio_dress": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2652"
+   ]
+  },
+  "Ktan_Mirei_dress": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2653"
+   ]
+  },
+  "Ktan_Miria_dress": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2722"
+   ]
+  },
+  "Ktan_Momoka_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2654"
+   ]
+  },
+  "Ktan_Nagi_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2724"
+   ]
+  },
+  "Ktan_Nana_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2656"
+   ]
+  },
+  "Ktan_Natalia_dress": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2657"
+   ]
+  },
+  "Ktan_Next_Frontier_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2658"
+   ]
+  },
+  "Ktan_Nina_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2659"
+   ]
+  },
+  "Ktan_Nono_dress": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2660"
+   ]
+  },
+  "Ktan_PARTY_TIME_GOLD_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2661"
+   ]
+  },
+  "Ktan_Rainbow_Colors": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2662"
+   ]
+  },
+  "Ktan_Ranko_2_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2663"
+   ]
+  },
+  "Ktan_Ranko_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2725"
+   ]
+  },
+  "Ktan_Riamu_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2664"
+   ]
+  },
+  "Ktan_Rin_dress": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2665"
+   ]
+  },
+  "Ktan_Sachiko_hair": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2666"
+   ]
+  },
+  "Ktan_Sanae_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2667"
+   ]
+  },
+  "Ktan_Satiko_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2726"
+   ]
+  },
+  "Ktan_Shiki_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2668"
+   ]
+  },
+  "Ktan_Shiki_head": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2669"
+   ]
+  },
+  "Ktan_Shin_2_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2670"
+   ]
+  },
+  "Ktan_Shin_dress": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2671"
+   ]
+  },
+  "Ktan_Shoko_dress": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2672"
+   ]
+  },
+  "Ktan_Tsukasa_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2673"
+   ]
+  },
+  "Ktan_Tsukasa_head": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2674"
+   ]
+  },
+  "Ktan_Uzuki_dress": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2675"
+   ]
+  },
+  "Ktan_Will_Forever_1_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2676"
+   ]
+  },
+  "Ktan_Yoshino_2_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2677"
+   ]
+  },
+  "Ktan_Yoshino_3_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2678"
+   ]
+  },
+  "Ktan_Yoshino_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2727"
+   ]
+  },
+  "Ktan_Yui_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2728"
+   ]
+  },
+  "Ktan_Yukari_2_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2679"
+   ]
+  },
+  "Ktan_Yukari_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2680"
+   ]
+  },
+  "Ktan_Yukimi_2_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2681"
+   ]
+  },
+  "Ktan_Yukimi_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2682"
+   ]
+  },
+  "Ktan_Yuko_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2683"
+   ]
+  },
+  "Ktan_Yumi_2_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2684"
+   ]
+  },
+  "Ktan_Yumi_dress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2685"
+   ]
+  },
+  "Ktan_kaede_dress": {
+   "1.1": [
+    "https://t.me/KK_archive_modlibrary/2639"
    ]
   },
   "Kurisus Jacket(Glove)": {
@@ -1777,6 +2178,11 @@
   "M2M.ToksikKaliahBlouse": {
    "v1.0.1": [
     "https://t.me/KK_archive_modlibrary/1313"
+   ]
+  },
+  "MLP.lust_tattoo": {
+   "v1.0.0": [
+    "https://t.me/KK_archive_modlibrary/2707"
    ]
   },
   "MLS_semi_msc_1": {
@@ -1869,6 +2275,11 @@
     "https://t.me/KK_archive_modlibrary/1672"
    ]
   },
+  "Meisho_Acc": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2733"
+   ]
+  },
   "MiSideRoom": {
    "1.1": [
     "https://t.me/KK_archive_modlibrary/241"
@@ -1922,6 +2333,11 @@
   "Modified headmod": {
    "2.3": [
     "https://t.me/KK_archive_modlibrary/1701"
+   ]
+  },
+  "Monorail.ReikaSSR03": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2703"
    ]
   },
   "Mordhau.Outfit.Maker": {
@@ -2745,6 +3161,16 @@
     "https://t.me/KK_archive_modlibrary/1917"
    ]
   },
+  "UmaTail": {
+   "1": [
+    "https://t.me/KK_archive_modlibrary/2734"
+   ]
+  },
+  "Uma_Hair": {
+   "1": [
+    "https://t.me/KK_archive_modlibrary/2736"
+   ]
+  },
   "Uma_Shader_N+P": {
    "1.1": [
     "https://t.me/KK_archive_modlibrary/168"
@@ -3027,6 +3453,16 @@
     "https://t.me/KK_archive_modlibrary/2451"
    ]
   },
+  "[Ltsuki]Ranko": {
+   "1.0.0": [
+    "https://t.me/KK_archive_modlibrary/2701"
+   ]
+  },
+  "[Ltsuki]SSKaede": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2702"
+   ]
+  },
   "[SolityL]Kyoka_Princess connect": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/2546"
@@ -3066,6 +3502,11 @@
   "[YueFengYu]巫女饰品化": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/2235"
+   ]
+  },
+  "[ZONE]Kotone Fujita": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2732"
    ]
   },
   "[cgss] katana": {
@@ -3240,6 +3681,11 @@
   "anse_dogtag_mod": {
    "1": [
     "https://t.me/KK_archive_modlibrary/1015"
+   ]
+  },
+  "anse_dress_mod": {
+   "1": [
+    "https://t.me/KK_archive_modlibrary/2730"
    ]
   },
   "anse_flareu_slirt_mod": {
@@ -3565,6 +4011,7 @@
   },
   "bianjing": {
    "0.1": [
+    "https://t.me/KK_archive_modlibrary/273",
     "https://t.me/KK_archive_modlibrary/221"
    ]
   },
@@ -3676,6 +4123,7 @@
   },
   "cattavern": {
    "0.1": [
+    "https://t.me/KK_archive_modlibrary/276",
     "https://t.me/KK_archive_modlibrary/226"
    ]
   },
@@ -3821,6 +4269,11 @@
   "com.AgiShark.CLazy_Moves": {
    "0.9.1": [
     "https://t.me/KK_archive_modlibrary/26"
+   ]
+  },
+  "com.AgiShark.CLazy_WallRun": {
+   "0.9.0": [
+    "https://t.me/KK_archive_modlibrary/27"
    ]
   },
   "com.AgiShark.Cartoon_F": {
@@ -5164,6 +5617,11 @@
     "https://t.me/KK_archive_modlibrary/1728"
    ]
   },
+  "com.yogurt.shiny-colors_eyes": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2729"
+   ]
+  },
   "com.zf9UK2ZA0.Lowrise_pants03": {
    "1.0.0": [
     "https://t.me/KK_archive_modlibrary/2305"
@@ -5364,6 +5822,7 @@
   },
   "dfd": {
    "0.1": [
+    "https://t.me/KK_archive_modlibrary/268",
     "https://t.me/KK_archive_modlibrary/215"
    ]
   },
@@ -5537,6 +5996,11 @@
     "https://t.me/KK_archive_modlibrary/1234"
    ]
   },
+  "fls1037hair": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2740"
+   ]
+  },
   "fnaf.mod": {
    "v1.0": [
     "https://t.me/KK_archive_modlibrary/2313"
@@ -5675,6 +6139,16 @@
   "gray.Gems": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/2145"
+   ]
+  },
+  "groove_casual_modpack": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2744"
+   ]
+  },
+  "groove_default_hair": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2745"
    ]
   },
   "grs": {
@@ -5952,6 +6426,11 @@
     "https://t.me/KK_archive_modlibrary/1440"
    ]
   },
+  "hd": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2739"
+   ]
+  },
   "headcrab": {
    "v1": [
     "https://t.me/KK_archive_modlibrary/2340"
@@ -6005,6 +6484,9 @@
   "horse": {
    "1.2": [
     "https://t.me/KK_archive_modlibrary/2141"
+   ],
+   "1.6": [
+    "https://t.me/KK_archive_modlibrary/2761"
    ]
   },
   "hotaru_03_modpack": {
@@ -6791,6 +7273,7 @@
   },
   "ktzzwh": {
    "0.1": [
+    "https://t.me/KK_archive_modlibrary/272",
     "https://t.me/KK_archive_modlibrary/220"
    ]
   },
@@ -6879,6 +7362,81 @@
     "https://t.me/KK_archive_modlibrary/2535"
    ]
   },
+  "lrdj._leah_claudius_mod": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2696"
+   ]
+  },
+  "lrdj._nobara_mod": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2695"
+   ]
+  },
+  "lrdj.cgss_common_dresses": {
+   "v1.2": [
+    "https://t.me/KK_archive_modlibrary/2687"
+   ]
+  },
+  "lrdj.frederica_outfits": {
+   "1.2": [
+    "https://t.me/KK_archive_modlibrary/2698"
+   ]
+  },
+  "lrdj.kanade_outfits": {
+   "v1.1": [
+    "https://t.me/KK_archive_modlibrary/2689"
+   ]
+  },
+  "lrdj.mihossrdress": {
+   "v2.2": [
+    "https://t.me/KK_archive_modlibrary/2694"
+   ]
+  },
+  "lrdj.mika_outfits": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2693"
+   ]
+  },
+  "lrdj.minami_ssr_outfits": {
+   "0.1": [
+    "https://t.me/KK_archive_modlibrary/2697"
+   ]
+  },
+  "lrdj.nana_ssr_outfits": {
+   "0.1": [
+    "https://t.me/KK_archive_modlibrary/2686"
+   ]
+  },
+  "lrdj.nightmare_blood": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2691"
+   ]
+  },
+  "lrdj.rin_ssr_outfits": {
+   "v2.1": [
+    "https://t.me/KK_archive_modlibrary/2699"
+   ]
+  },
+  "lrdj.scathach_mod": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2688"
+   ]
+  },
+  "lrdj.shiki_outfits": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2690"
+   ]
+  },
+  "lrdj.starlit_season": {
+   "v1.3": [
+    "https://t.me/KK_archive_modlibrary/2692"
+   ]
+  },
+  "lrdj.syuko_ssr_outfits": {
+   "v2.2": [
+    "https://t.me/KK_archive_modlibrary/2700"
+   ]
+  },
   "luci7_microbkini": {
    "v1.0": [
     "https://t.me/KK_archive_modlibrary/1580"
@@ -6896,6 +7454,7 @@
   },
   "lyfx": {
    "0.1": [
+    "https://t.me/KK_archive_modlibrary/267",
     "https://t.me/KK_archive_modlibrary/213"
    ]
   },
@@ -6932,6 +7491,16 @@
   "m14.shaman": {
    "1": [
     "https://t.me/KK_archive_modlibrary/1310"
+   ]
+  },
+  "machan_casual_modpack": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2746"
+   ]
+  },
+  "machan_uniform_modpack": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2747"
    ]
   },
   "mae_dirtypair": {
@@ -6992,6 +7561,11 @@
   "mayu_scarlet_rose_modpack": {
    "v1.0": [
     "https://t.me/KK_archive_modlibrary/2591"
+   ]
+  },
+  "mcqueen_swim_modpack": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2748"
    ]
   },
   "mgs4000": {
@@ -7153,6 +7727,21 @@
   "moderchan.shimakazeshirt": {
    "1.1": [
     "https://t.me/KK_archive_modlibrary/1324"
+   ]
+  },
+  "mods.nono": {
+   "1.1": [
+    "https://t.me/KK_archive_modlibrary/2705"
+   ]
+  },
+  "mods.sonic": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2708"
+   ]
+  },
+  "mods.sonico": {
+   "v1.0": [
+    "https://t.me/KK_archive_modlibrary/2709"
    ]
   },
   "momoura.kemonofriends": {
@@ -7555,6 +8144,16 @@
     "https://t.me/KK_archive_modlibrary/1519"
    ]
   },
+  "nature_casual_modpack": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2749"
+   ]
+  },
+  "nature_uniform_modpack": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2750"
+   ]
+  },
   "noob": {
    "0.0.1": [
     "https://t.me/KK_archive_modlibrary/2335"
@@ -7713,6 +8312,7 @@
   },
   "prison": {
    "0.1": [
+    "https://t.me/KK_archive_modlibrary/271",
     "https://t.me/KK_archive_modlibrary/219"
    ]
   },
@@ -7842,6 +8442,16 @@
     "https://t.me/KK_archive_modlibrary/1841"
    ]
   },
+  "scarlet_uniform_modpack": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2751"
+   ]
+  },
+  "scarlet_xmas_modpack": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2752"
+   ]
+  },
   "scyy": {
    "1.1": [
     "https://t.me/KK_archive_modlibrary/238"
@@ -7875,6 +8485,7 @@
   },
   "shuidao": {
    "0.1": [
+    "https://t.me/KK_archive_modlibrary/264",
     "https://t.me/KK_archive_modlibrary/209"
    ]
   },
@@ -8108,6 +8719,16 @@
     "https://t.me/KK_archive_modlibrary/2614"
    ]
   },
+  "tarumae_default_hair": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2753"
+   ]
+  },
+  "tarumae_uniform_modpack": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2754"
+   ]
+  },
   "tentacles": {
    "v1": [
     "https://t.me/KK_archive_modlibrary/2337"
@@ -8125,6 +8746,7 @@
   },
   "tkc": {
    "0.1": [
+    "https://t.me/KK_archive_modlibrary/265",
     "https://t.me/KK_archive_modlibrary/211"
    ]
   },
@@ -8142,6 +8764,16 @@
   "tsg_mx_out": {
    "unknown": [
     "https://t.me/KK_archive_modlibrary/2257"
+   ]
+  },
+  "turbo_default_hair": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2755"
+   ]
+  },
+  "turbo_uniform_modpack": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2756"
    ]
   },
   "turime_face": {
@@ -8162,6 +8794,41 @@
   "ubin_GUNDAM_Weapons": {
    "v1.2.0": [
     "https://t.me/KK_archive_modlibrary/2412"
+   ]
+  },
+  "uma_school_s_modpack": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2758",
+    "https://t.me/KK_archive_modlibrary/2737"
+   ]
+  },
+  "uma_school_s_modpack_kai": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2759"
+   ]
+  },
+  "uma_school_swimsuit": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2757"
+   ]
+  },
+  "uma_training_modpack": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2760",
+    "https://t.me/KK_archive_modlibrary/2738"
+   ]
+  },
+  "umagirlmod": {
+   "4": [
+    "https://t.me/KK_archive_modlibrary/2763"
+   ],
+   "8": [
+    "https://t.me/KK_archive_modlibrary/2764"
+   ]
+  },
+  "umamusume_tail": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2735"
    ]
   },
   "uncensor.BPCartoonUncensor": {
@@ -8680,6 +9347,11 @@
     "https://t.me/KK_archive_modlibrary/1261"
    ]
   },
+  "yqd106901hair": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/2743"
+   ]
+  },
   "yu000.GymClothesSet": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/1491"
@@ -8763,6 +9435,7 @@
   },
   "zhandao": {
    "0.1": [
+    "https://t.me/KK_archive_modlibrary/274",
     "https://t.me/KK_archive_modlibrary/222"
    ]
   },
@@ -8785,6 +9458,7 @@
   },
   "zouhuaye": {
    "0.1": [
+    "https://t.me/KK_archive_modlibrary/270",
     "https://t.me/KK_archive_modlibrary/217"
    ]
   },
@@ -8810,6 +9484,7 @@
   },
   "zycd": {
    "0.1": [
+    "https://t.me/KK_archive_modlibrary/269",
     "https://t.me/KK_archive_modlibrary/216"
    ]
   },
@@ -8820,6 +9495,7 @@
   },
   "zzzsubway": {
    "0.1": [
+    "https://t.me/KK_archive_modlibrary/266",
     "https://t.me/KK_archive_modlibrary/212"
    ]
   },
