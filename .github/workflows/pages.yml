@@ -47,9 +47,9 @@ jobs:
           mkdir -p _site/indices
           # The folder is called data/ in the repo, but the site keeps publishing it under /indices/.
           cp -r data/. _site/indices/
-          # telegram.json, data/mega/*.json, data/drive/*.json and data/pixeldrain/*.json, data/dropbox/*.json, data/mediafire/*.json and data/catbox/*.json and data/gofile/*.json are
+          # data/mega/*.json, data/drive/*.json and data/pixeldrain/*.json, data/dropbox/*.json, data/mediafire/*.json and data/catbox/*.json and data/gofile/*.json are
           # published merged, as mod.json, rather than as separate files.
-          rm -rf _site/indices/telegram.json _site/indices/mega _site/indices/drive _site/indices/pixeldrain _site/indices/dropbox _site/indices/mediafire _site/indices/catbox _site/indices/gofile
+          rm -rf _site/indices/mega _site/indices/drive _site/indices/pixeldrain _site/indices/dropbox _site/indices/mediafire _site/indices/catbox _site/indices/gofile
 
           # mod.json: {"<guid>": [{"version": "1.2", "mega": [link, ...], "drive": [...], "pixeldrain": [...],
           #            "dropbox": [...], "mediafire": [...], "catbox": [...], "gofile": [...], "telegram": [...]}, ...]}
@@ -58,7 +58,7 @@ jobs:
           #  - Versions are normalized (internal/siteindex/version.go): "1", "v1.0", "1.00" and "1.0.0"
           #    are all "1.0", so the same version is never listed twice.
           #  - Links of a host are de-duplicated (best link of each folder first, folders in file-name
-          #    order); telegram links keep the newest-first order of telegram.json.
+          #    order); telegram links come from data/telegram/*.json.
           #
           # modpack.json (betterrepack) is published in the same shape, replacing the raw copy made above:
           # {"<guid>": [{"version": "1.2", "betterrepack": [link, ...]}, ...]}, newest first, unknown last.

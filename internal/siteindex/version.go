@@ -78,7 +78,7 @@ func parseVersion(raw string) (parsedVersion, bool) {
 func (p parsedVersion) String() string { return strings.Join(p.parts, ".") + p.suffix }
 
 // NormalizeVersion returns the canonical text of a version, or Unknown when raw isn't one
-// ("", "-", "null", "(noVer)", a mod name...). koikatsucards.com shows the same version in
+// ("", "-", "null", "(noVer)", a mod name...). sources show the same version in
 // several ways ("1", "1.0", "v1.0", "1.00", "1.0.0"), and they all become "1.0".
 func NormalizeVersion(raw string) string {
 	p, ok := parseVersion(raw)

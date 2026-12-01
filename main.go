@@ -61,7 +61,7 @@ type source struct {
 	run  func() (newMods, failures int)
 }
 
-// Flags passed on to every scraper that supports them (all but koikatsucards).
+// Flags passed on to every scraper that supports them.
 var (
 	retryFailedFlag = flag.Bool("retry-failed", false, "probe again the files recorded as not indexable")
 	fullFlag        = flag.Bool("full", false, "ignore the caches and probe every file")
@@ -92,7 +92,6 @@ func sources() []source {
 	return []source{
 		{"pixiv", nil}, // collector: pixiv profiles (from kk-author-scraper), their links go to config/*.json
 		{"bepis", nil}, // collector: cards of db.bepis.moe (from kk-author-scraper), their links go to config/*.json
-		{"koikatsucards", func() (int, int) { return scrapers.ScrapeMods(), 0 }},
 		{"betterrepack", func() (int, int) { return scrapers.RunModpack(runArgs()), 0 }},
 		{"mega", func() (int, int) { return scrapers.RunMega(runArgs()) }},
 		{"drive", func() (int, int) { return scrapers.RunDrive(runArgs()) }},

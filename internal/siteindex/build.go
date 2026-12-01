@@ -9,7 +9,7 @@ import (
 )
 
 // Sources are the file hosts of an entry, in output order. The folder sources are the
-// directories data/<name>/*.json; telegram is data/telegram.json plus data/telegram/*.json.
+// directories data/<name>/*.json; telegram is data/telegram/*.json.
 var folderSources = []string{"mega", "drive", "pixeldrain", "dropbox", "mediafire", "catbox", "gofile"}
 
 // Entry is one version of one mod, with the links to it on every file host (empty list = none).
@@ -102,13 +102,12 @@ func (b builder) index() Index {
 // Build reads the index files under dataDir and merges them.
 //   - data/<source>/*.json hold {"guids": {"<guid>": {"<version>": [link, ...]}}}, read in
 //     file-name order (the best link of each folder is first in its list).
-//   - data/telegram.json is a newest-first list of {"Guid", "Version", "Link"}; data/telegram/*.json
-//     (indexed chats) is read like the folder sources.
+//   - data/telegram/*.json (indexed chats) is read like the folder sources.
 func Build(dataDir string) (Index, error) {
 	b := builder{}
 
 	// data/telegram/*.json (the chats of config/telegram.json) has the same format as the folder
-	// sources and ends up in the same "telegram" links as data/telegram.json.
+	// sources and ends up in the "telegram" links.
 	for _, source := range append(append([]string{}, folderSources...), "telegram") {
 		files, err := filepath.Glob(filepath.Join(dataDir, source, "*.json"))
 		if err != nil {
@@ -144,21 +143,6 @@ func Build(dataDir string) (Index, error) {
 		}
 	}
 
-	raw, err := os.ReadFile(filepath.Join(dataDir, "telegram.json"))
-	if err != nil && !os.IsNotExist(err) {
-		return nil, err
-	}
-	if err == nil {
-		var mods []struct{ Guid, Version, Link string }
-		if err := json.Unmarshal(raw, &mods); err != nil {
-			return nil, fmt.Errorf("telegram.json: %w", err)
-		}
-		for _, m := range mods {
-			if m.Link != "" {
-				b.add(m.Guid, m.Version, "telegram", m.Link)
-			}
-		}
-	}
 	return b.index(), nil
 }
 

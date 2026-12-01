@@ -2,8 +2,7 @@ package scrapers
 
 // GUID index for zipmods posted in Telegram chats (channels and groups), using gotd/td.
 //
-// This is not the koikatsucards.com scraper in telegram.go (that one only copies an existing
-// index); it reads the chats themselves, so it works for chats nobody has indexed.
+// It reads the chats themselves, so it works for chats nobody has indexed.
 //
 // How it works, per chat listed in config/telegram.json:
 //  1. messages.search (the "documents" filter, with the name queries ".zip" and ".zipmod", which

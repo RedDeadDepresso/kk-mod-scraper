@@ -52,7 +52,7 @@ func TestBuild(t *testing.T) {
 	d := t.TempDir()
 	write(t, filepath.Join(d, "mega", "a.json"), `{"guids":{"g":{"v1.0":["m1"],"1.0.0":["m1","m2"],"unknown":["m3"],"2.0":["m4"]}}}`)
 	write(t, filepath.Join(d, "drive", "a.json"), `{"guids":{"g":{"1":["d1"]},"h":{"3":["d2"]}}}`)
-	write(t, filepath.Join(d, "telegram.json"), `[{"Guid":"g","Version":"-","Link":"t2"},{"Guid":"g","Version":"v1","Link":"t1"},{"Guid":"","Version":"1","Link":"x"}]`)
+	write(t, filepath.Join(d, "telegram", "a.json"), `{"guids":{"g":{"-":["t2"],"v1":["t1"]}}}`)
 
 	idx, err := Build(d)
 	if err != nil {
