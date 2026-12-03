@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T14:20:54",
- "count": 7271,
+ "generated": "2026-12-03T14:23:36",
+ "count": 7359,
  "guids": {
   "1010Lovely": {
    "unknown": [
@@ -1098,6 +1098,16 @@
     "https://t.me/KK_archive_modlibrary/3861"
    ]
   },
+  "Amana_PC": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9142"
+   ]
+  },
+  "Amana_PC2": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9143"
+   ]
+  },
   "Amiya_Jacket": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/3726"
@@ -1295,11 +1305,13 @@
   },
   "Aramis cloth": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9095",
     "https://t.me/KK_archive_modlibrary/5623"
    ]
   },
   "Aramis skirt": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9096",
     "https://t.me/KK_archive_modlibrary/5624"
    ]
   },
@@ -2941,6 +2953,7 @@
   },
   "Celis": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9097",
     "https://t.me/KK_archive_modlibrary/6414"
    ]
   },
@@ -2957,6 +2970,16 @@
   "Cetol": {
    "v1.1.0": [
     "https://t.me/KK_archive_modlibrary/4213"
+   ]
+  },
+  "Changli - Wuthering Waves": {
+   "unknown": [
+    "https://t.me/KK_archive_modlibrary/9066"
+   ]
+  },
+  "Changli - Wuthering Waves studio acc": {
+   "unknown": [
+    "https://t.me/KK_archive_modlibrary/9065"
    ]
   },
   "Charmveil_": {
@@ -3100,6 +3123,7 @@
   },
   "Colphene": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9098",
     "https://t.me/KK_archive_modlibrary/6436"
    ]
   },
@@ -3119,6 +3143,7 @@
   },
   "Colphenenurse": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9099",
     "https://t.me/KK_archive_modlibrary/6437"
    ]
   },
@@ -3512,6 +3537,11 @@
   "DLSGX": {
    "DLSGX": [
     "https://t.me/KK_archive_modlibrary/4364"
+   ]
+  },
+  "DM_RC2": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9140"
    ]
   },
   "DPShoes": {
@@ -4091,6 +4121,7 @@
   },
   "EliseR": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9100",
     "https://t.me/KK_archive_modlibrary/5626"
    ]
   },
@@ -4154,6 +4185,7 @@
   },
   "Emma": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9101",
     "https://t.me/KK_archive_modlibrary/5627"
    ]
   },
@@ -5661,6 +5693,16 @@
     "https://t.me/KK_archive_modlibrary/8599"
    ]
   },
+  "Hiyuki -  Wuthering Waves": {
+   "unknown": [
+    "https://t.me/KK_archive_modlibrary/9068"
+   ]
+  },
+  "Hiyuki -  Wuthering Waves studio acc": {
+   "1.0.0": [
+    "https://t.me/KK_archive_modlibrary/9067"
+   ]
+  },
   "Homa": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/4114"
@@ -5721,6 +5763,16 @@
     "https://t.me/KK_archive_modlibrary/239"
    ]
   },
+  "Hsin - Wuthering Waves": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9070"
+   ]
+  },
+  "Hsin - Wuthering Waves studio acc": {
+   "1.0.0": [
+    "https://t.me/KK_archive_modlibrary/9069"
+   ]
+  },
   "Huangjy1574.ApronClothing": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/1298"
@@ -5769,6 +5821,11 @@
   "Ingrid_head_123_123": {
    "v0.1.9": [
     "https://t.me/KK_archive_modlibrary/5610"
+   ]
+  },
+  "Ink Cheongsam": {
+   "1": [
+    "https://t.me/KK_archive_modlibrary/9085"
    ]
   },
   "Innocence_": {
@@ -6448,6 +6505,7 @@
   },
   "Karin": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9102",
     "https://t.me/KK_archive_modlibrary/5628",
     "https://t.me/KK_archive_modlibrary/3744"
    ]
@@ -6817,6 +6875,7 @@
   },
   "Krolik": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9103",
     "https://t.me/KK_archive_modlibrary/6440"
    ]
   },
@@ -8433,6 +8492,7 @@
   },
   "LTZ.powerover.Shader": {
    "v1.0": [
+    "https://t.me/KK_archive_modlibrary/9020",
     "https://t.me/KK_archive_modlibrary/160"
    ]
   },
@@ -9282,6 +9342,7 @@
   },
   "Miyu": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9104",
     "https://t.me/KK_archive_modlibrary/3496",
     "https://t.me/KK_archive_modlibrary/3497"
    ]
@@ -9879,6 +9940,11 @@
     "https://t.me/KK_archive_modlibrary/7558"
    ]
   },
+  "No.X_Sweater": {
+   "1": [
+    "https://t.me/KK_archive_modlibrary/9087"
+   ]
+  },
   "NoHair": {
    "0": [
     "https://t.me/KK_archive_modlibrary/8853"
@@ -9901,6 +9967,7 @@
   },
   "Noyrz.thigh_garter_w_blendshape": {
    "1.3": [
+    "https://t.me/KK_archive_modlibrary/9001",
     "https://t.me/KK_archive_modlibrary/6058",
     "https://t.me/KK_archive_modlibrary/5491"
    ]
@@ -9925,6 +9992,11 @@
   "Numb.Aemeath": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/5608"
+   ]
+  },
+  "Numb.Blackbird-Unfazed Denim": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9002"
    ]
   },
   "Numb.ChenXing-Full Bloom": {
@@ -9955,6 +10027,11 @@
   "Numb.Fritia-Pool Patrol": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/7665"
+   ]
+  },
+  "Numb.Hsin": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9003"
    ]
   },
   "Numb.Longyan": {
@@ -10158,6 +10235,7 @@
     "https://t.me/KK_archive_modlibrary/6154"
    ],
    "1.2": [
+    "https://t.me/KK_archive_modlibrary/9014",
     "https://t.me/KK_archive_modlibrary/6155"
    ]
   },
@@ -10236,6 +10314,9 @@
    "1.24": [
     "https://t.me/KK_archive_modlibrary/8502"
    ],
+   "1.25": [
+    "https://t.me/KK_archive_modlibrary/9017"
+   ],
    "1.3": [
     "https://t.me/KK_archive_modlibrary/6283"
    ],
@@ -10287,6 +10368,7 @@
     "https://t.me/KK_archive_modlibrary/6182"
    ],
    "2.1": [
+    "https://t.me/KK_archive_modlibrary/9018",
     "https://t.me/KK_archive_modlibrary/6183"
    ]
   },
@@ -10402,10 +10484,12 @@
   },
   "Phantom.fingerandtoenails": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9006",
     "https://t.me/KK_archive_modlibrary/6206",
     "https://t.me/KK_archive_modlibrary/5834"
    ],
    "1.1": [
+    "https://t.me/KK_archive_modlibrary/9007",
     "https://t.me/KK_archive_modlibrary/6207"
    ]
   },
@@ -10421,7 +10505,13 @@
   },
   "Phantom.fuyukoSSR3": {
    "1.1": [
+    "https://t.me/KK_archive_modlibrary/9009",
     "https://t.me/KK_archive_modlibrary/6211"
+   ]
+  },
+  "Phantom.fuyukoSSR4": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9010"
    ]
   },
   "Phantom.fuyuko_head": {
@@ -10429,16 +10519,19 @@
     "https://t.me/KK_archive_modlibrary/6214"
    ],
    "1.3": [
+    "https://t.me/KK_archive_modlibrary/9013",
     "https://t.me/KK_archive_modlibrary/6213"
    ]
   },
   "Phantom.fuyukossr1": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9008",
     "https://t.me/KK_archive_modlibrary/6210"
    ]
   },
   "Phantom.fuyukossr6": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9011",
     "https://t.me/KK_archive_modlibrary/6212"
    ]
   },
@@ -10447,12 +10540,19 @@
     "https://t.me/KK_archive_modlibrary/6216"
    ],
    "1.1": [
+    "https://t.me/KK_archive_modlibrary/9012",
     "https://t.me/KK_archive_modlibrary/6215"
    ]
   },
   "Phantom.gkmed": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9015",
     "https://t.me/KK_archive_modlibrary/6217"
+   ]
+  },
+  "Phantom.gkmsailor": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9016"
    ]
   },
   "Phantom.hanaPL5": {
@@ -10798,6 +10898,7 @@
   },
   "Phantom.sunsetskypass": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9019",
     "https://t.me/KK_archive_modlibrary/6187"
    ]
   },
@@ -11147,6 +11248,11 @@
   "Raime.DungeonAssetsPack1": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/5835"
+   ]
+  },
+  "Raime.FaceHorseHarness": {
+   "1.1": [
+    "https://t.me/KK_archive_modlibrary/9022"
    ]
   },
   "RandomPlay": {
@@ -11552,6 +11658,21 @@
     "https://t.me/KK_archive_modlibrary/7705"
    ]
   },
+  "SBZBlackbird_nighty": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9060"
+   ]
+  },
+  "SBZ_Oneiroi": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9061"
+   ]
+  },
+  "SBZalphard": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9064"
+   ]
+  },
   "SBZhuayuan": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/5288",
@@ -11589,6 +11710,16 @@
   "SBZxin": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/8611"
+   ]
+  },
+  "SBZzankou_L1": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9062"
+   ]
+  },
+  "SBZ‌zankou_head": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9063"
    ]
   },
   "SIROA_hair": {
@@ -12309,6 +12440,7 @@
   },
   "Sny.TaimaFeli.Mod": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9073",
     "https://t.me/KK_archive_modlibrary/3223"
    ]
   },
@@ -12734,6 +12866,16 @@
     "https://t.me/KK_archive_modlibrary/550"
    ]
   },
+  "Sock.AICacc": {
+   "1.2": [
+    "https://t.me/KK_archive_modlibrary/9074"
+   ]
+  },
+  "Sock.RoboAccessories": {
+   "2.0": [
+    "https://t.me/KK_archive_modlibrary/9075"
+   ]
+  },
   "Socks2jacket": {
    "1": [
     "https://t.me/KK_archive_modlibrary/8581"
@@ -12762,6 +12904,7 @@
   },
   "StarRail_34Sa": {
    "unknown": [
+    "https://t.me/KK_archive_modlibrary/9005",
     "https://t.me/KK_archive_modlibrary/8501"
    ]
   },
@@ -13060,6 +13203,11 @@
     "https://t.me/KK_archive_modlibrary/8583"
    ]
   },
+  "Tenka_PC": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9144"
+   ]
+  },
   "Thatdude.Ayaka": {
    "1.2": [
     "https://t.me/KK_archive_modlibrary/4218"
@@ -13200,8 +13348,14 @@
   },
   "TheGrandmaster": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9105",
     "https://t.me/KK_archive_modlibrary/5629",
     "https://t.me/KK_archive_modlibrary/5630"
+   ]
+  },
+  "The_Empress_s_Dark_Coil": {
+   "1": [
+    "https://t.me/KK_archive_modlibrary/9089"
    ]
   },
   "Thelema - Shadowbringer": {
@@ -13455,6 +13609,16 @@
     "https://t.me/KK_archive_modlibrary/4117"
    ]
   },
+  "Typhoeus - Arknights Endfield": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9072"
+   ]
+  },
+  "Typhoeus - Arknights Endfield studio acc": {
+   "1.0.0": [
+    "https://t.me/KK_archive_modlibrary/9071"
+   ]
+  },
   "UMP9 2": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/8737",
@@ -13537,6 +13701,7 @@
   },
   "Ump45": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9106",
     "https://t.me/KK_archive_modlibrary/3681"
    ]
   },
@@ -13771,6 +13936,14 @@
     "https://t.me/KK_archive_modlibrary/133"
    ]
   },
+  "White5B_ChatGPT": {
+   "1.9": [
+    "https://t.me/KK_archive_modlibrary/9083"
+   ],
+   "2.0": [
+    "https://t.me/KK_archive_modlibrary/9084"
+   ]
+  },
   "Willet-Gagem-MenInBlack.KidnapperKitMaker": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/2225"
@@ -13937,6 +14110,7 @@
   },
   "Yuni": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9107",
     "https://t.me/KK_archive_modlibrary/5017",
     "https://t.me/KK_archive_modlibrary/2526"
    ]
@@ -16491,6 +16665,7 @@
   },
   "[Makise]Varesa": {
    "1": [
+    "https://t.me/KK_archive_modlibrary/8995",
     "https://t.me/KK_archive_modlibrary/6657"
    ]
   },
@@ -17520,6 +17695,46 @@
     "https://t.me/KK_archive_modlibrary/5856"
    ]
   },
+  "[RoastDuck]Anais": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9048"
+   ]
+  },
+  "[RoastDuck]Anais_headmod": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9049"
+   ]
+  },
+  "[RoastDuck]Clukay_WeddingDress": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9054"
+   ]
+  },
+  "[RoastDuck]Clukay_headmod": {
+   "2.0": [
+    "https://t.me/KK_archive_modlibrary/9050",
+    "https://t.me/KK_archive_modlibrary/9051"
+   ],
+   "2.1": [
+    "https://t.me/KK_archive_modlibrary/9052"
+   ]
+  },
+  "[RoastDuck]Clukay_maid": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9053"
+   ]
+  },
+  "[RoastDuck]Dusevnyj_JK": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9057"
+   ]
+  },
+  "[RoastDuck]Dusevnyj_headmod": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9055",
+    "https://t.me/KK_archive_modlibrary/9056"
+   ]
+  },
   "[RoastDuck]Eagletta": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/8590"
@@ -17558,6 +17773,16 @@
   "[RoastDuck]Hiyuki_girl_headmod": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/8593"
+   ]
+  },
+  "[RoastDuck]Implacable": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9058"
+   ]
+  },
+  "[RoastDuck]Implacable_headmod": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9059"
    ]
   },
   "[RoastDuck]Luosela_headmod": {
@@ -17632,6 +17857,7 @@
   },
   "[SolityL]Agir_New Year": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9076",
     "https://t.me/KK_archive_modlibrary/3775"
    ]
   },
@@ -17715,6 +17941,7 @@
   },
   "[SolityL]Clukay_GirlsFrontline": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9077",
     "https://t.me/KK_archive_modlibrary/5256",
     "https://t.me/KK_archive_modlibrary/3669"
    ]
@@ -17748,6 +17975,11 @@
   "[SolityL]Helena_swimsuit": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/3852"
+   ]
+  },
+  "[SolityL]Hihumi_Racing_Blue Archive": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9078"
    ]
   },
   "[SolityL]Hikari_Blue Archive": {
@@ -17861,6 +18093,7 @@
   },
   "[SolityL]Le Malin_Azur Lane": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9079",
     "https://t.me/KK_archive_modlibrary/5284",
     "https://t.me/KK_archive_modlibrary/3817"
    ]
@@ -17868,6 +18101,11 @@
   "[SolityL]LeMalin_BunnyGirl_AzurLane": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/7710"
+   ]
+  },
+  "[SolityL]LexingtonII_Maid_Azur Lane": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9080"
    ]
   },
   "[SolityL]Lillia acc": {
@@ -18022,6 +18260,11 @@
     "https://t.me/KK_archive_modlibrary/2545"
    ]
   },
+  "[SolityL]Shun_Swimsuit_Blue Archive": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9081"
+   ]
+  },
   "[SolityL]Sirius_nvpu": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/3786",
@@ -18153,6 +18396,11 @@
   "[Timmeh]Sims FK Ports": {
    "2.0": [
     "https://t.me/KK_archive_modlibrary/611"
+   ]
+  },
+  "[XSF]yanusi": {
+   "2026.6.7": [
+    "https://t.me/KK_archive_modlibrary/9090"
    ]
   },
   "[YFY]Kotori": {
@@ -19084,9 +19332,134 @@
     "https://t.me/KK_archive_modlibrary/7686"
    ]
   },
+  "[reb_orange] vanya ori gloves": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9023"
+   ]
+  },
+  "[reb_orange] vanya ori hair": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9024"
+   ]
+  },
+  "[reb_orange] vanya ori legwear": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9025"
+   ]
+  },
+  "[reb_orange] vanya ori skirt": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9027"
+   ]
+  },
+  "[reb_orange] vanya ori top": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9028"
+   ]
+  },
+  "[reb_orange] vanya ori tops": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9029"
+   ]
+  },
+  "[reb_orange] vanya swim bots": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9030"
+   ]
+  },
+  "[reb_orange] vanya swim bra": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9031"
+   ]
+  },
+  "[reb_orange] vanya swim hair": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9033"
+   ]
+  },
+  "[reb_orange] vanya swimsuit arms": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9036"
+   ]
+  },
+  "[reb_orange] vanya swimsuit bot": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9037"
+   ]
+  },
+  "[reb_orange] vanya swimsuit bots": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9038"
+   ]
+  },
+  "[reb_orange] vanya swimsuit hair": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9039"
+   ]
+  },
+  "[reb_orange] vanya swimsuit panty": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9040"
+   ]
+  },
+  "[reb_orange] vanya swimsuit tops": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9041"
+   ]
+  },
   "[reb_orange]leni shoes": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/7684"
+   ]
+  },
+  "[reb_orange]vanya ori shoes": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9026"
+   ]
+  },
+  "[reb_orange]vanya swim bra ribbon": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9042"
+   ]
+  },
+  "[reb_orange]vanya swim flower": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9032"
+   ]
+  },
+  "[reb_orange]vanya swim sandal": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9044"
+   ]
+  },
+  "[reb_orange]vanya swim sandal ribbon": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9043"
+   ]
+  },
+  "[reb_orange]vanya swimsuit legwear": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9045"
+   ]
+  },
+  "[reb_orange]vanya swimsuit sandal": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9046"
+   ]
+  },
+  "[reb_orange]vanya swimsuit starfish": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9047"
+   ]
+  },
+  "[reb_orange]vanya swimsuit wing": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9034"
+   ]
+  },
+  "[reb_orange]vanya swimsuit wing2": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9035"
    ]
   },
   "[sankarea]米砂": {
@@ -19575,6 +19948,7 @@
   },
   "[纸鸢]可可": {
    "1.1": [
+    "https://t.me/KK_archive_modlibrary/9110",
     "https://t.me/KK_archive_modlibrary/5316",
     "https://t.me/KK_archive_modlibrary/3921"
    ]
@@ -19684,6 +20058,11 @@
     "https://t.me/KK_archive_modlibrary/6702"
    ]
   },
+  "[纸鸢]妮夏": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9111"
+   ]
+  },
   "[纸鸢]姬子-启行": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/6709"
@@ -19747,6 +20126,7 @@
   },
   "[纸鸢]希格莉德": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9112",
     "https://t.me/KK_archive_modlibrary/6703"
    ]
   },
@@ -19825,6 +20205,11 @@
     "https://t.me/KK_archive_modlibrary/6834"
    ]
   },
+  "[纸鸢]星神-阿哈": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9113"
+   ]
+  },
   "[纸鸢]星穹布洛妮娅": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/5449",
@@ -19844,6 +20229,11 @@
   "[纸鸢]月下誓约-此生相携": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/6848"
+   ]
+  },
+  "[纸鸢]月下誓约-红繁香满": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9114"
    ]
   },
   "[纸鸢]来古士": {
@@ -19912,6 +20302,7 @@
   },
   "[纸鸢]流萤-春日手信": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9115",
     "https://t.me/KK_archive_modlibrary/6837"
    ]
   },
@@ -19929,6 +20320,7 @@
   },
   "[纸鸢]海伦-星夜华尔兹": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9116",
     "https://t.me/KK_archive_modlibrary/6808"
    ]
   },
@@ -19953,6 +20345,9 @@
    ]
   },
   "[纸鸢]火花": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9117"
+   ],
    "1.1": [
     "https://t.me/KK_archive_modlibrary/6775"
    ]
@@ -20124,6 +20519,7 @@
   },
   "[纸鸢]瓦蕾莎": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9118",
     "https://t.me/KK_archive_modlibrary/5317",
     "https://t.me/KK_archive_modlibrary/4061"
    ]
@@ -20131,6 +20527,11 @@
   "[纸鸢]白芷": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/6853"
+   ]
+  },
+  "[纸鸢]真珠": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9119"
    ]
   },
   "[纸鸢]神里绫华-花时来信": {
@@ -20210,11 +20611,13 @@
   },
   "[纸鸢]罗蕾莱-暮色絮语": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9121",
     "https://t.me/KK_archive_modlibrary/6781"
    ]
   },
   "[纸鸢]罗蕾莱GF2": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9122",
     "https://t.me/KK_archive_modlibrary/6782"
    ]
   },
@@ -20298,6 +20701,11 @@
     "https://t.me/KK_archive_modlibrary/6759"
    ]
   },
+  "[纸鸢]莉莉": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9123"
+   ]
+  },
   "[纸鸢]莉莉娅": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/6856"
@@ -20336,6 +20744,7 @@
   },
   "[纸鸢]薄荷": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9124",
     "https://t.me/KK_archive_modlibrary/6744"
    ]
   },
@@ -20354,6 +20763,11 @@
     "https://t.me/KK_archive_modlibrary/6800"
    ]
   },
+  "[纸鸢]虚照": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9125"
+   ]
+  },
   "[纸鸢]西格莉卡": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/6319"
@@ -20361,6 +20775,7 @@
   },
   "[纸鸢]诺姆": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9126",
     "https://t.me/KK_archive_modlibrary/6745"
    ]
   },
@@ -20448,6 +20863,11 @@
     "https://t.me/KK_archive_modlibrary/6785"
    ]
   },
+  "[纸鸢]阿哈-群星乐透": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9127"
+   ]
+  },
   "[纸鸢]阿捷塔": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/6694"
@@ -20480,6 +20900,7 @@
   },
   "[纸鸢]露西ww": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9128",
     "https://t.me/KK_archive_modlibrary/6723"
    ]
   },
@@ -20557,6 +20978,7 @@
   },
   "[蓬莱伝説]獅白ぼたん mod": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9129",
     "https://t.me/KK_archive_modlibrary/3917",
     "https://t.me/KK_archive_modlibrary/2910"
    ]
@@ -20750,6 +21172,11 @@
    "unknown": [
     "https://t.me/KK_archive_modlibrary/5311",
     "https://t.me/KK_archive_modlibrary/3884"
+   ]
+  },
+  "aerbien": {
+   "unknown": [
+    "https://t.me/KK_archive_modlibrary/9146"
    ]
   },
   "aersasi": {
@@ -21450,6 +21877,7 @@
   },
   "avywen": {
    "1": [
+    "https://t.me/KK_archive_modlibrary/9145",
     "https://t.me/KK_archive_modlibrary/5672",
     "https://t.me/KK_archive_modlibrary/3590"
    ]
@@ -21946,6 +22374,7 @@
   },
   "bunny_band_custom": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9021",
     "https://t.me/KK_archive_modlibrary/2203"
    ]
   },
@@ -28501,6 +28930,11 @@
     "https://t.me/KK_archive_modlibrary/1250"
    ]
   },
+  "guishi": {
+   "unknown": [
+    "https://t.me/KK_archive_modlibrary/9147"
+   ]
+  },
   "gun1": {
    "v1": [
     "https://t.me/KK_archive_modlibrary/931"
@@ -28930,6 +29364,7 @@
   },
   "heart_belt": {
    "1.0.0": [
+    "https://t.me/KK_archive_modlibrary/9082",
     "https://t.me/KK_archive_modlibrary/5492"
    ]
   },
@@ -33348,6 +33783,11 @@
     "https://t.me/KK_archive_modlibrary/8472"
    ]
   },
+  "nipple id cardt": {
+   "1": [
+    "https://t.me/KK_archive_modlibrary/9086"
+   ]
+  },
   "nistayh": {
    "1": [
     "https://t.me/KK_archive_modlibrary/8852"
@@ -33568,6 +34008,9 @@
    ]
   },
   "origamifrog.ILLGAMEStex": {
+   "0.7": [
+    "https://t.me/KK_archive_modlibrary/9004"
+   ],
    "1.0": [
     "https://t.me/KK_archive_modlibrary/5861"
    ]
@@ -34284,6 +34727,11 @@
   "prxy": {
    "1": [
     "https://t.me/KK_archive_modlibrary/7366"
+   ]
+  },
+  "public lavatory set": {
+   "1.1": [
+    "https://t.me/KK_archive_modlibrary/9088"
    ]
   },
   "pur1": {
@@ -36603,6 +37051,7 @@
   },
   "umamusume_tail": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9000",
     "https://t.me/KK_archive_modlibrary/2774",
     "https://t.me/KK_archive_modlibrary/2735"
    ]
@@ -37308,6 +37757,11 @@
     "https://t.me/KK_archive_modlibrary/1493"
    ]
   },
+  "xingdengbao": {
+   "unknown": [
+    "https://t.me/KK_archive_modlibrary/9141"
+   ]
+  },
   "xinghai": {
    "0": [
     "https://t.me/KK_archive_modlibrary/4158"
@@ -37610,6 +38064,8 @@
   },
   "xukmi.Shaders.VanillaPlus": {
    "1.6.0": [
+    "https://t.me/KK_archive_modlibrary/9091",
+    "https://t.me/KK_archive_modlibrary/9093",
     "https://t.me/KK_archive_modlibrary/6455",
     "https://t.me/KK_archive_modlibrary/6456"
    ],
@@ -37618,9 +38074,10 @@
     "https://t.me/KK_archive_modlibrary/7324"
    ],
    "1.7.2": [
+    "https://t.me/KK_archive_modlibrary/9092",
+    "https://t.me/KK_archive_modlibrary/9094",
     "https://t.me/KK_archive_modlibrary/6891",
-    "https://t.me/KK_archive_modlibrary/6892",
-    "https://t.me/KK_archive_modlibrary/165"
+    "https://t.me/KK_archive_modlibrary/6892"
    ]
   },
   "xukmi.Shaders.VanillaPlus.Tess": {
@@ -38377,6 +38834,7 @@
   },
   "zhuifang2QJ": {
    "1": [
+    "https://t.me/KK_archive_modlibrary/9109",
     "https://t.me/KK_archive_modlibrary/8746",
     "https://t.me/KK_archive_modlibrary/5253",
     "https://t.me/KK_archive_modlibrary/3656"
@@ -38384,6 +38842,7 @@
   },
   "zhuifang97": {
    "1": [
+    "https://t.me/KK_archive_modlibrary/9108",
     "https://t.me/KK_archive_modlibrary/5255",
     "https://t.me/KK_archive_modlibrary/3658"
    ]
@@ -38666,6 +39125,11 @@
     "https://t.me/KK_archive_modlibrary/6750"
    ]
   },
+  "哈尼娅-80929179": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9130"
+   ]
+  },
   "夏日咨询": {
    "1.0.0": [
     "https://t.me/KK_archive_modlibrary/4825",
@@ -38715,6 +39179,11 @@
     "https://t.me/KK_archive_modlibrary/4568"
    ]
   },
+  "异环饰品one": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9131"
+   ]
+  },
   "拉弥亚-茕心溯愿": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/6752"
@@ -38728,6 +39197,26 @@
   "时雨绮罗-挚愿甜绒": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/6732"
+   ]
+  },
+  "明音凛": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9135"
+   ]
+  },
+  "明音凛(全金属摇滚)": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9132"
+   ]
+  },
+  "明音凛(节能生活)": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9133"
+   ]
+  },
+  "明音凛(茜色丝绒)": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9134"
    ]
   },
   "星绘（田间漫步）": {
@@ -38764,9 +39253,19 @@
     "https://t.me/KK_archive_modlibrary/4588"
    ]
   },
+  "灵可(待机状态)": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9136"
+   ]
+  },
   "灵可-80929179": {
    "1.0": [
     "https://t.me/KK_archive_modlibrary/8763"
+   ]
+  },
+  "灵可（暮春物语）": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9137"
    ]
   },
   "珐格兰丝(云中芳色)": {
@@ -38826,6 +39325,7 @@
   },
   "知更鸟": {
    "1.0": [
+    "https://t.me/KK_archive_modlibrary/9120",
     "https://t.me/KK_archive_modlibrary/5418",
     "https://t.me/KK_archive_modlibrary/4553",
     "https://t.me/KK_archive_modlibrary/4556"
@@ -38997,6 +39497,16 @@
    "1.0": [
     "https://t.me/KK_archive_modlibrary/5446",
     "https://t.me/KK_archive_modlibrary/4611"
+   ]
+  },
+  "黑羽(不凋羽)": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9138"
+   ]
+  },
+  "黑羽(牧星者)": {
+   "1.0": [
+    "https://t.me/KK_archive_modlibrary/9139"
    ]
   },
   "黑羽-80929179": {
