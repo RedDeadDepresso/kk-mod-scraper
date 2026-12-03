@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30T11:29:10",
- "count": 1681,
+ "generated": "2026-12-03T02:09:59",
+ "count": 1686,
  "guids": {
   "(willdie)shazhi_Dress": {
    "2": [
@@ -1319,6 +1319,11 @@
     "https://t.me/c/2549022984/2681"
    ]
   },
+  "DS27_HS2_shades": {
+   "1": [
+    "https://t.me/c/2549022984/2720"
+   ]
+  },
   "Daiichi_Acc": {
    "1.0": [
     "https://t.me/c/2549022984/8547"
@@ -2330,6 +2335,7 @@
   },
   "Mw_TaikiShuttle": {
    "1.2": [
+    "https://t.me/c/2549022984/77494",
     "https://t.me/c/2549022984/72512"
    ]
   },
@@ -2349,10 +2355,10 @@
   },
   "N3x7xp_HH-45": {
    "10.27": [
+    "https://t.me/c/2549022984/77401",
     "https://t.me/c/2549022984/72622",
     "https://t.me/c/2549022984/47056",
-    "https://t.me/c/2549022984/43265",
-    "https://t.me/c/2549022984/10492"
+    "https://t.me/c/2549022984/43265"
    ]
   },
   "NEPS": {
@@ -2930,6 +2936,11 @@
     "https://t.me/c/2549022984/2789"
    ]
   },
+  "StarAmberBot1": {
+   "v0.1": [
+    "https://t.me/c/2549022984/77402"
+   ]
+  },
   "Starstorm.Studio.Garbage": {
    "1.1": [
     "https://t.me/c/2549022984/2901"
@@ -3489,6 +3500,11 @@
     "https://t.me/c/2549022984/66056",
     "https://t.me/c/2549022984/62532",
     "https://t.me/c/2549022984/58071"
+   ]
+  },
+  "[Ayaya]xiaomaisui_AP_mod": {
+   "1.0": [
+    "https://t.me/c/2549022984/77405"
    ]
   },
   "[B1li]114600": {
@@ -4122,6 +4138,11 @@
     "https://t.me/c/2549022984/9603"
    ]
   },
+  "[Ltsuki]NoireMaid": {
+   "1.0.0": [
+    "https://t.me/c/2549022984/77403"
+   ]
+  },
   "[Ltsuki]PjskMiku": {
    "1.0.0": [
     "https://t.me/c/2549022984/20526"
@@ -4229,7 +4250,8 @@
   "[Makise]Aglaea": {
    "1": [
     "https://t.me/c/2549022984/3347",
-    "https://t.me/c/2549022984/3296"
+    "https://t.me/c/2549022984/3296",
+    "https://t.me/c/2549022984/2829"
    ]
   },
   "[Makise]Alice": {
@@ -5289,6 +5311,7 @@
   },
   "[Ruby]Taiki_Shuttle": {
    "1": [
+    "https://t.me/c/2549022984/77493",
     "https://t.me/c/2549022984/72511"
    ]
   },
@@ -8128,6 +8151,11 @@
   "miside.sleepymita_": {
    "unknown": [
     "https://t.me/c/2549022984/2765"
+   ]
+  },
+  "mmno": {
+   "1.0": [
+    "https://t.me/c/2549022984/77480"
    ]
   },
   "moderchan.CharamakerSupportMOD": {

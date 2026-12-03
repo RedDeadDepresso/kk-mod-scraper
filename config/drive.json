@@ -51,7 +51,7 @@
     {
       "name": "db.bepis.moe",
       "source": "db.bepis.moe",
-      "newest_card": 402669,
+      "newest_card": 402786,
       "links": [
         "https://drive.google.com/file/d/1qJfK788U_ZWbE_cZLCNx9aygUyYVLAQz/view",
         "https://drive.google.com/file/d/1bmPWKBuo0-JKjCKFwixIbHIvRpIBLhPd/view",
@@ -119,14 +119,16 @@
     {
       "name": "pixiv",
       "source": "pixiv",
-      "newest_profile": "2026-12-01T04:59:08Z",
+      "newest_profile": "2026-12-02T20:03:53Z",
       "links": [
         "https://drive.google.com/drive/folders/1kVaI2sylO34dUyUcKvqSfLK_OHket8Oy",
         "https://drive.google.com/drive/folders/1AT3t5_R6XMKQgDS3QG2MGLvNAGEhQQSR",
         "https://drive.google.com/drive/folders/1FKXniPkcpRitiXD_RriUHj_PYGBdP8hY",
         "https://drive.google.com/drive/folders/1TXGGrpEfNWbKxu4DQDuBbVaFhHEUY0Yj",
-        "https://drive.google.com/drive/folders/134ElP0UbQuEpy6zNo2YSPN4hUUMx60QP",
-        "https://drive.google.com/drive/folders/1Ad1Jt45YbSGDiKAis_UWUhN5MtIcw_A_"
+        "https://drive.google.com/drive/folders/1Z2e4Mgyca96vKVeyurNua7wMbecj0xl5",
+        "https://drive.google.com/drive/folders/104sLFq4QEMXgCC3wI8CL9wzau7eRSx3m",
+        "https://drive.google.com/drive/folders/16rrjNZiCUpDyl2HLobZ-Id3Epd5wnl8f",
+        "https://drive.google.com/drive/folders/108bI5ZZsYKwT_lYRcUtxklIudjRsQ6Ry"
       ]
     }
   ]

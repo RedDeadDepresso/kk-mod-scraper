@@ -21,10 +21,9 @@
     {
       "name": "db.bepis.moe",
       "source": "db.bepis.moe",
-      "newest_card": 402669,
+      "newest_card": 402786,
       "links": [
         "https://pixeldrain.com/u/Z75fiYCD",
-        "https://pixeldrain.com/u/s5KXavwZ",
         "https://pixeldrain.com/u/KbYwcz3L",
         "https://pixeldrain.com/u/wcyeNZiZ",
         "https://pixeldrain.com/l/UD4GXufY"
@@ -33,7 +32,7 @@
     {
       "name": "pixiv",
       "source": "pixiv",
-      "newest_profile": "2026-12-01T04:59:08Z",
+      "newest_profile": "2026-12-02T20:03:53Z",
       "links": []
     }
   ]
