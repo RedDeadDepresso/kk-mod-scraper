@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-03T14:24:26",
- "count": 1067,
+ "generated": "2026-12-04T04:17:23",
+ "count": 1069,
  "guids": {
   "1134 mods": {
    "1.0": [
@@ -1100,6 +1100,16 @@
     "https://t.me/KKDOC/1046"
    ]
   },
+  "Rio_bodysuit_123_123": {
+   "1.0": [
+    "https://t.me/KKDOC/7832"
+   ]
+  },
+  "Rio_head_123_123": {
+   "v0.1.9": [
+    "https://t.me/KKDOC/7833"
+   ]
+  },
   "Rozaliya - Coral Sunrise": {
    "unknown": [
     "https://t.me/KKDOC/2387"
@@ -2075,6 +2085,7 @@
   },
   "[Makise]Velina": {
    "1": [
+    "https://t.me/KKDOC/7836",
     "https://t.me/KKDOC/6777"
    ]
   },
