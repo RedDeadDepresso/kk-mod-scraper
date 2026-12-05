@@ -1,0 +1,271 @@
+{
+ "generated": "2026-12-05T11:40:44",
+ "count": 53,
+ "guids": {
+  "Alexae.BubblegumUncensor": {
+   "1.0.1": [
+    "https://drive.google.com/file/d/19hTXLPo7RnUAa21Xf_zMYkjkJH4Mxz-i/view"
+   ]
+  },
+  "DA.AuraEffect": {
+   "1.0.0": [
+    "https://drive.google.com/file/d/1nwKaDUAkGG-_YYPgLEvXnGxnS4pIg8Gk/view"
+   ]
+  },
+  "HarvexARC.MatCapShader": {
+   "1.0.0": [
+    "https://drive.google.com/file/d/1SAjzyWh_ErRjixqehDvhAsiVikY2nMji/view"
+   ]
+  },
+  "HarvexARC.ShaderPack": {
+   "1.0.0": [
+    "https://drive.google.com/file/d/1j7ee5DiD9cK8eg7IACpU1iNE2x-vsjVC/view"
+   ]
+  },
+  "KK_MaterialEditor.BetterMatcap": {
+   "1": [
+    "https://drive.google.com/file/d/1I7Eo5Q0cX0wrR1tDE9M46_q6T859Yr0P/view"
+   ]
+  },
+  "KK_MaterialEditor.BlurShader": {
+   "1.0": [
+    "https://drive.google.com/file/d/1fvm1ZUIoFYBheEVf0DRJvfD-yZXmNnIM/view"
+   ]
+  },
+  "KK_MaterialEditor.DAShaders": {
+   "1.0": [
+    "https://drive.google.com/file/d/1EVmhBqF-7kJ5tjk45VIxN1Oev-DQYZy-/view"
+   ]
+  },
+  "KK_MaterialEditor.FXHologram": {
+   "1.1": [
+    "https://drive.google.com/file/d/126I-PLzSMxEsiC6BD4mFI_OCPhqnp2P8/view"
+   ]
+  },
+  "KK_MaterialEditor.Glitch": {
+   "1": [
+    "https://drive.google.com/file/d/1amqQZoz2UWo1E19KVrTxgSthBp1MrLXt/view"
+   ]
+  },
+  "KK_MaterialEditor.Goo": {
+   "1": [
+    "https://drive.google.com/file/d/11-HN_TziPYKOJRW-fohS5KHEtZi9Y27X/view"
+   ]
+  },
+  "KK_MaterialEditor.Magnification": {
+   "2.0.0": [
+    "https://drive.google.com/file/d/1rWBb8by-0FIeK3fARHbNts-9CqQmuzkw/view"
+   ]
+  },
+  "KK_MaterialEditor.Space": {
+   "1": [
+    "https://drive.google.com/file/d/11fiUpYG6xDhHBiNSiHAcP-96hDhqphqr/view"
+   ]
+  },
+  "KK_MaterialEditor.Swirl": {
+   "1": [
+    "https://drive.google.com/file/d/1iKgT5MBim-mzJ4HMEPz9aUlFTsqxKI5t/view"
+   ]
+  },
+  "KK_MaterialEditor.Triplanar": {
+   "1": [
+    "https://drive.google.com/file/d/1PiCHBm1yVtU2y-MESOwKMhpC3c3IP5D0/view"
+   ]
+  },
+  "KK_MaterialEditor.Wireframe": {
+   "1.0": [
+    "https://drive.google.com/file/d/14WkMyIprPPNHQPfbxj3THwcOZ1srU93r/view"
+   ]
+  },
+  "KK_UncensorSelector.Base": {
+   "1.1": [
+    "https://drive.google.com/file/d/1StR7qhVvV0kOg43GH4OOS6D5aDO5_GiY/view"
+   ]
+  },
+  "Portia.DualScroll": {
+   "1.0.1": [
+    "https://drive.google.com/file/d/1rAqdlU26zCCuHbEKkPsiOpP_vzBubIhn/view"
+   ]
+  },
+  "SAC.Dong": {
+   "0.1": [
+    "https://drive.google.com/file/d/1nW8UndLDAeYI2yqZklf_sDnxMa-a44gB/view"
+   ]
+  },
+  "SAC.ucspack": {
+   "0.52": [
+    "https://drive.google.com/file/d/1utmKByI001XZleYEK1XK2a0lNvdmMNlu/view"
+   ]
+  },
+  "[glitter].Tattoo": {
+   "1.0": [
+    "https://drive.google.com/file/d/1zZFoVeDgRFxtP5oYpSCwYHvffmYbGnXV/view"
+   ]
+  },
+  "anon.uncensorselector.profundis": {
+   "0.5.2": [
+    "https://drive.google.com/file/d/1_k0iO3weTFiPpw_BIAHMHuBl6nZ2GM_k/view"
+   ]
+  },
+  "balls.color_match": {
+   "1.0": [
+    "https://drive.google.com/file/d/1foQbMKEWZjaWI9wSPKueIombM5PzuEYv/view"
+   ]
+  },
+  "bodymod.amputee": {
+   "1.0.3": [
+    "https://drive.google.com/file/d/1Y_OaX4rt7rCvcuSLp5wLNISibwA22M-w/view"
+   ]
+  },
+  "com.DeathWeasel.AccessoryHairBack": {
+   "1.3": [
+    "https://drive.google.com/file/d/13N-IISuppMilOpSTS9SMjf6eTPh6Y8OU/view"
+   ]
+  },
+  "com.DeathWeasel.AccessoryHairExtension": {
+   "1.2": [
+    "https://drive.google.com/file/d/1_7l2Jae4yFTvENFur4T4qjf07PUkhAGN/view"
+   ]
+  },
+  "com.DeathWeasel.AccessoryHairFront": {
+   "1.2": [
+    "https://drive.google.com/file/d/1lWLf-6nlXVmEb8FWE6iw-MaiatV1pU-b/view"
+   ]
+  },
+  "com.DeathWeasel.AccessoryHairSide": {
+   "1.1": [
+    "https://drive.google.com/file/d/1e-HulVIpdi7UATH2XRaN1s3E_4pWWG0C/view"
+   ]
+  },
+  "com.DeathWeasel.Pixelate": {
+   "1.0": [
+    "https://drive.google.com/file/d/1pzNCqraLkEcpsHRoBY_qRq8hB5xplo35/view"
+   ]
+  },
+  "com.DeathWeasel.XIII": {
+   "1.2": [
+    "https://drive.google.com/file/d/1DYm-b0nm8xbJ3rBAO16WkrrzzSDY7kGk/view"
+   ]
+  },
+  "earthship.BlurryIris": {
+   "1.0.0": [
+    "https://drive.google.com/file/d/1RqJJswsFg4xRxDoFha3cWWAXW3tHC8Pq/view"
+   ]
+  },
+  "earthship.Budget": {
+   "1.0.0": [
+    "https://drive.google.com/file/d/1xKWjvedUCRon7QRSxobB3sFIXOdsb0PY/view"
+   ]
+  },
+  "earthship.CurlySideHair": {
+   "1.0.0": [
+    "https://drive.google.com/file/d/1L2pUDkt7VYU-n82rL6_BDmedF4q8HCGu/view"
+   ]
+  },
+  "earthship.CutoutQipao": {
+   "1.0.0": [
+    "https://drive.google.com/file/d/1_s8S1kanPILkkRcMFDczhYNG9UrtgjYD/view"
+   ]
+  },
+  "earthship.HeartFishnetSchoolSwimsuit": {
+   "1.0.0": [
+    "https://drive.google.com/file/d/11g1oHFIJVan8iEfq4AptWnCBnJ7MwVtf/view"
+   ]
+  },
+  "earthship.gazebo": {
+   "1.0.0": [
+    "https://drive.google.com/file/d/1FeiZrSZFyrAMBFrp6ruhqQdO0eu5jBM7/view"
+   ]
+  },
+  "earthship.pantyhose": {
+   "1.0.0": [
+    "https://drive.google.com/file/d/15_OTizhRCC9nOm2L-2fLXU5dZT8uT0k1/view"
+   ]
+  },
+  "earthship.tiara": {
+   "1.0.0": [
+    "https://drive.google.com/file/d/1sA9Kfe0Ld2mwp0yNTeBSZQEYBZ_vTEeh/view"
+   ]
+  },
+  "earthship.type12_eyebrow_nolines": {
+   "1.0.0": [
+    "https://drive.google.com/file/d/1EcRCGW5i94uPQedegJwZe4KSxeB3f0qI/view"
+   ]
+  },
+  "furry.shit": {
+   "1.0": [
+    "https://drive.google.com/file/d/1NvGKe7yM8M3o9KAIukzi4S8wTiVSmK3q/view"
+   ]
+  },
+  "koikatu.add01": {
+   "unknown": [
+    "https://drive.google.com/file/d/1UuVaQUSzOjPUgpdmzJL-sqJ4eH3n1vs-/view"
+   ]
+  },
+  "koikatu.add02": {
+   "unknown": [
+    "https://drive.google.com/file/d/1Z-icspmA9ABpfd0BSz3rPHCBBgbP4g1H/view"
+   ]
+  },
+  "koikatu.add03": {
+   "unknown": [
+    "https://drive.google.com/file/d/1_8Llz8-yVlx8-UKg6RDDYvokdo2kOL8a/view"
+   ]
+  },
+  "koikatu.add04": {
+   "unknown": [
+    "https://drive.google.com/file/d/1M4r854hquNpBYESPA7SgE_3T6xr3Emiw/view"
+   ]
+  },
+  "koikatu.add05": {
+   "unknown": [
+    "https://drive.google.com/file/d/1n3WGAnopAtL7zYvSEKVpkRZh9Sya4HLw/view"
+   ]
+  },
+  "koikatu.add21": {
+   "unknown": [
+    "https://drive.google.com/file/d/1VIO202CUpM1MSgJnBB3jWx9A-fkllytr/view"
+   ]
+  },
+  "koikatu.add22": {
+   "unknown": [
+    "https://drive.google.com/file/d/1IGgzUVdz519shamPnAAJQnBCad1DK8Ux/view"
+   ]
+  },
+  "koikatu.add23": {
+   "unknown": [
+    "https://drive.google.com/file/d/13BDykVzrYYwU8hhc05Y1MfZwQe5q8G7Y/view"
+   ]
+  },
+  "nakay.Top jacket": {
+   "1.0": [
+    "https://drive.google.com/file/d/1DX9JB1ZTCGsimcF2DmdPAkdEdTrGAFmT/view"
+   ]
+  },
+  "nashi.IBL": {
+   "1.1": [
+    "https://drive.google.com/file/d/1FqRi4IgQXxgtqf0twVGNyq71k16oiIoj/view"
+   ]
+  },
+  "uncensor.CartoonUncensor": {
+   "1.1.1": [
+    "https://drive.google.com/file/d/1qD48O5lgiur5t8XhjSha3OxMcEQVCmIs/view"
+   ]
+  },
+  "uncensor.KK_LO": {
+   "0.5.3": [
+    "https://drive.google.com/file/d/1u-nqJbRdcHJe6JM7NvsSMnS4qoiK8c-c/view"
+   ]
+  },
+  "uncensor.SoS": {
+   "1.2": [
+    "https://drive.google.com/file/d/1ex7p2gKLBNaSbsx3zzaDeUTVofoRmu48/view"
+   ]
+  },
+  "uncensor.moderchan": {
+   "1.0.2": [
+    "https://drive.google.com/file/d/1FeM6CtLr6A5sRUy0l1JbYNroVwrgyfim/view"
+   ]
+  }
+ }
+}

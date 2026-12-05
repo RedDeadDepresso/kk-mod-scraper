@@ -33,7 +33,7 @@
     {
       "name": "db.bepis.moe",
       "source": "db.bepis.moe",
-      "newest_card": 402808,
+      "newest_card": 403060,
       "links": [
         "https://www.mediafire.com/file/ozen2amab46hoj6",
         "https://www.mediafire.com/folder/wn6706mrelwhp6d",
@@ -234,8 +234,10 @@
     {
       "name": "pixiv",
       "source": "pixiv",
-      "newest_profile": "2026-12-03T02:06:28Z",
-      "links": []
+      "newest_profile": "2026-12-05T09:36:19Z",
+      "links": [
+        "https://www.mediafire.com/folder/u0i7ijlqg4gus"
+      ]
     }
   ]
 }
