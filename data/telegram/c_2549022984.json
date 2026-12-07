@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T11:44:33",
- "count": 1702,
+ "generated": "2026-12-07T12:57:59",
+ "count": 1704,
  "guids": {
   "(willdie)shazhi_Dress": {
    "2": [
@@ -2447,11 +2447,13 @@
   },
   "OguriCapHair1": {
    "unknown": [
+    "https://t.me/c/2549022984/77824",
     "https://t.me/c/2549022984/75641"
    ]
   },
   "OguriCapHair2": {
    "unknown": [
+    "https://t.me/c/2549022984/77823",
     "https://t.me/c/2549022984/75638"
    ]
   },
@@ -2829,6 +2831,16 @@
   "Scaramouche": {
    "unknown": [
     "https://t.me/c/2549022984/2785"
+   ]
+  },
+  "Seele - star rail": {
+   "unknown": [
+    "https://t.me/c/2549022984/77826"
+   ]
+  },
+  "Seele - star rail studio acc": {
+   "unknown": [
+    "https://t.me/c/2549022984/77825"
    ]
   },
   "Shadow_Garden": {
@@ -8883,10 +8895,10 @@
   },
   "xukmi.Shaders.FX": {
    "1.0": [
+    "https://t.me/c/2549022984/77790",
     "https://t.me/c/2549022984/42631",
     "https://t.me/c/2549022984/31965",
-    "https://t.me/c/2549022984/24594",
-    "https://t.me/c/2549022984/2916"
+    "https://t.me/c/2549022984/24594"
    ]
   },
   "xukmi.Shaders.VanillaPlus": {
