@@ -91,6 +91,7 @@ func bepisArgs() []string {
 func sources() []source {
 	return []source{
 		{"pixiv", nil}, // collector: pixiv profiles (from kk-author-scraper), their links go to config/*.json
+		{"telegram-links", nil}, // collector: Telegram links of kk-author-scraper, their links go to config/*.json
 		{"bepis", nil}, // collector: cards of db.bepis.moe (from kk-author-scraper), their links go to config/*.json
 		{"betterrepack", func() (int, int) { return scrapers.RunModpack(runArgs()), 0 }},
 		{"mega", func() (int, int) { return scrapers.RunMega(runArgs()) }},
@@ -187,7 +188,7 @@ func main() {
 			kinds = append(kinds, k)
 		}
 	}
-	forumFailures, bepisFailures, pixivFailures := 0, 0, 0
+	forumFailures, bepisFailures, pixivFailures, tgLinksFailures := 0, 0, 0, 0
 	if len(kinds) > 0 {
 		forumArgs := []string{"-kinds", strings.Join(kinds, ",")}
 		if *fullFlag {
@@ -199,6 +200,9 @@ func main() {
 		}
 		if enabled["pixiv"] {
 			_, pixivFailures = scrapers.RunPixiv(bepisArgs(), kinds)
+		}
+		if enabled["telegram-links"] {
+			_, tgLinksFailures = scrapers.RunTelegramLinks(bepisArgs(), kinds)
 		}
 	}
 
@@ -229,6 +233,9 @@ func main() {
 	}
 	if pixivFailures > 0 {
 		fatal("The pixiv profiles could not be scraped completely (see the errors above)", "problems", pixivFailures)
+	}
+	if tgLinksFailures > 0 {
+		fatal("The Telegram links of kk-author-scraper could not be filed completely (see the errors above)", "problems", tgLinksFailures)
 	}
 	if len(failures) > 0 {
 		fatal("Some items could not be processed (see the errors above)", failures...)

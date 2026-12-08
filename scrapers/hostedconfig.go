@@ -25,6 +25,9 @@ package scrapers
 // bio and comments were read) and "pixiv" by the pixiv profile scraper (pixivprofiles.go;
 // "newest_profile" is the newest profile that was read).
 //
+// A "telegram-links" group is filled from the Telegram links kk-author-scraper collected
+// (telegramlinks.go; "newest_messages" is, per chat, the newest message that was read).
+//
 // The old format, a plain JSON array of links, is still read (as one group named "manual").
 
 import (
@@ -58,6 +61,8 @@ type linkGroup struct {
 	NewestCard int         `json:"newest_card,omitempty"` // Bepis groups: how far the cached cards were read
 	// pixiv groups: "checked_at" of the newest profile that was read (RFC 3339, UTC)
 	NewestProfile string `json:"newest_profile,omitempty"`
+	// telegram-links groups: per chat, the highest message id whose links were read
+	NewestMessages map[string]int `json:"newest_messages,omitempty"`
 	Links      []string    `json:"links"`
 }
 
