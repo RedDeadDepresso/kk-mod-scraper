@@ -1,0 +1,545 @@
+{
+ "generated": "2026-12-08T03:49:50",
+ "count": 106,
+ "guids": {
+  "A-fan.Drachef mods": {
+   "1.1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/lb0RDJ6K"
+   ]
+  },
+  "A-fan.Kawasaki_Hiyori": {
+   "3.4": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/pOshCbYZ"
+   ]
+  },
+  "A-fan.Sutanburo_Drachef_mods": {
+   "5.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/xDsxECbD"
+   ]
+  },
+  "A-fan.Swimsuits": {
+   "0.5": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/4DsFlB6R"
+   ]
+  },
+  "Alvarna.ClothingSet5": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/UXtTXD5A"
+   ]
+  },
+  "Ashura.ClothingBundle": {
+   "9.81": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/5TsXUS7K"
+   ]
+  },
+  "Augh.YogaPants": {
+   "1.0.1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/NbthQLTZ"
+   ]
+  },
+  "Baalmod_Cetol": {
+   "1.43": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/UatHhSDA"
+   ]
+  },
+  "Cleep.ShoesCollection": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/hWlDSara"
+   ]
+  },
+  "EC001_atago": {
+   "1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/RakFgZyY"
+   ]
+  },
+  "EveKaczmarek.Clothes.Mod": {
+   "0.1.1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/wS1hXQKQ"
+   ],
+   "0.2": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/NfkR2AgD"
+   ]
+  },
+  "GaryuX.Narmaya": {
+   "1.1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/ZTlljDIb"
+   ]
+  },
+  "GaryuX.NarmayaHead": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/tG1Ryb5L"
+   ]
+  },
+  "GaryuX.Plachta": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/8PtRCTKJ"
+   ]
+  },
+  "GaryuX.Ryza3": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/ZT83jDxD"
+   ]
+  },
+  "GaryuX.ryza3swimpack": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/sT9jEBgD"
+   ]
+  },
+  "KKUSS": {
+   "1.10": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/RClziLzY"
+   ]
+  },
+  "Ktan_HL_Marine_head": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/8GljRQhC"
+   ]
+  },
+  "Ktan_HL_Marine_set": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/tW03Ta7C"
+   ]
+  },
+  "Ktan_Noriko_1_dress": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/lPkzyI7R"
+   ]
+  },
+  "Lucy_123_123": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/YSsRwDKL"
+   ]
+  },
+  "Lucy_head_123_123": {
+   "v0.1.9": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/kC0HyBhT"
+   ]
+  },
+  "Modified headmod": {
+   "2.2": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/IGs32LQZ"
+   ]
+  },
+  "Rinfu.StockingShader": {
+   "0.3": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/AOkVVD4J"
+   ]
+  },
+  "The Herta - Star Rail": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/UT13AZ4A"
+   ]
+  },
+  "The Herta - Star Rail studio acc": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/NK9RwRBR"
+   ]
+  },
+  "Topaz_Cetol": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/pC1jDTZL"
+   ]
+  },
+  "WW_Accs": {
+   "1.1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/BLdkhDDS"
+   ]
+  },
+  "WhateverTheFuckHolder": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/YfsVHZgb"
+   ]
+  },
+  "[Frostation] Accessories MK1": {
+   "1.8": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/0P0DlAxK"
+   ]
+  },
+  "[Grafko]Fenny wedding Dress Set": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/BPllnCjL"
+   ]
+  },
+  "[Grafko]Lyfe Infinite Sight Set": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/oL93HZSb"
+   ]
+  },
+  "[Grafko]Tess Secret Date": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/Ea0HyAxB"
+   ]
+  },
+  "[Grafko]The Shorekeeper Headmod": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/MG1zQZ7Q"
+   ]
+  },
+  "[Grafko]The Shorekeeper Set": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/kf1BUShb"
+   ]
+  },
+  "[Hatoko]オーロ・クロニー": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/gC0xwSjb"
+   ]
+  },
+  "[Kyonko]Mona_body_Acc": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/1XsHkJyR"
+   ],
+   "1.1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/NTkHFb6I"
+   ]
+  },
+  "[Makise]Burnice": {
+   "1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/BK0VGbIQ"
+   ]
+  },
+  "[Makise]Clorinde": {
+   "1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/4CtTzBjT"
+   ]
+  },
+  "[Makise]Vivian": {
+   "1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/cP9zVD4A"
+   ]
+  },
+  "[OoOoO]giMavuika": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/0a0VVZpT"
+   ]
+  },
+  "[ZONE]Dehya": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/pPsnEZ6Y"
+   ]
+  },
+  "[纸鸢]AliceSwimwear": {
+   "1.1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/VHE1lLzb"
+   ]
+  },
+  "[纸鸢]仪玄-墨形影踪": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/QK8h2DSY"
+   ]
+  },
+  "[纸鸢]可可": {
+   "1.1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/NPtjGLbR"
+   ]
+  },
+  "[纸鸢]叶瞬光": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/4Kkg2LwK"
+   ]
+  },
+  "[纸鸢]哥伦比娅": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/MTlmwQTK"
+   ]
+  },
+  "[纸鸢]希诺宁": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/lWkVHB6I"
+   ]
+  },
+  "[纸鸢]席德": {
+   "1.1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/kfk2HbTJ"
+   ]
+  },
+  "[纸鸢]桑多涅": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/BT93XIyb"
+   ]
+  },
+  "[纸鸢]橘福福": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/da903QKI"
+   ]
+  },
+  "[纸鸢]爱丽丝": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/5GNTkJAL"
+   ]
+  },
+  "[纸鸢]玛薇卡": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/VC9l2TSJ"
+   ]
+  },
+  "[纸鸢]简·杜": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/sO0VSDbI"
+   ]
+  },
+  "[纸鸢]薇薇安": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/UL03ATLI"
+   ]
+  },
+  "[纸鸢]阿格莱雅": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/dDsRiRKZ"
+   ]
+  },
+  "[纸鸢]青衣": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/xD8lwbCQ"
+   ]
+  },
+  "anke": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/9flRXLgR"
+   ]
+  },
+  "anse_low-rise_pants_mod": {
+   "1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/ELt1nLaT"
+   ]
+  },
+  "atagoBodytights": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/oW1HgLDI"
+   ]
+  },
+  "atago_panty": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/JClhVLDa"
+   ]
+  },
+  "atago_racing_out": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/wbsBBTDJ"
+   ]
+  },
+  "atago_tight_skirt": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/NbtFGZKQ"
+   ]
+  },
+  "atagoeyeline": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/we9DWJLQ"
+   ]
+  },
+  "atagospant": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/wK0T0bTZ"
+   ]
+  },
+  "bodytights.AccClothes": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/FT1VlDSa"
+   ]
+  },
+  "cm3d2": {
+   "1.5": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/VPs1mCAD"
+   ]
+  },
+  "com.DeathWeasel.Bras-atagosiler": {
+   "1.2": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/8O9j2aoA"
+   ]
+  },
+  "com.DeathWeasel.Bras_atagobra": {
+   "1.2": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/dWthCKoQ"
+   ]
+  },
+  "com.DeathWeasel.Bras_atagoout": {
+   "1.2": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/UX9BEabb"
+   ]
+  },
+  "com.gf.collection.ver120": {
+   "1.2.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/Ze0xyZYC"
+   ]
+  },
+  "dongtan.dress": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/JK9X1ZJB"
+   ]
+  },
+  "giuls.sunshine accessories": {
+   "1.5": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/Qf9ngAwA"
+   ]
+  },
+  "guicoolsbikiniset": {
+   "4.30": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/5Ktx0JKZ"
+   ]
+  },
+  "gyobobo.LongSleeveTShirtSet": {
+   "1.1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/sL0nVZgb"
+   ]
+  },
+  "gyobobo.LongSleeveTShirtSet_atago": {
+   "1.1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/gKth3L4J"
+   ]
+  },
+  "gyobobo.LongSleeveTShirtSet_takao": {
+   "1.1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/UK1lRT6L"
+   ]
+  },
+  "hyy1": {
+   "1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/gP0VmTaa"
+   ]
+  },
+  "kiarapolicebot": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/BXsHRB5B"
+   ]
+  },
+  "kiarapolicespant": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/9G0D3ZgQ"
+   ]
+  },
+  "kiarapolicetop": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/hWkDWJhY"
+   ]
+  },
+  "kks.ao_body_88": {
+   "1.0.1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/BTkR0TxT"
+   ]
+  },
+  "kks.co_bot_70": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/0H0XTRYa"
+   ]
+  },
+  "kks.co_bot_73": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/9S0zkBQA"
+   ]
+  },
+  "kks.co_bra_70": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/5P01gbiC"
+   ]
+  },
+  "kks.co_shorts_00.AccClothes": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/oasR0TYJ"
+   ]
+  },
+  "kks.co_shorts_70": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/tTl10TAK"
+   ]
+  },
+  "kks.co_top_70": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/oG8nUQwK"
+   ]
+  },
+  "manapua.miyabi": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/xb03zZ5D"
+   ]
+  },
+  "manapua.yanagi": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/BWkhABrA"
+   ]
+  },
+  "nakay.Top jacket_atago": {
+   "3.2.5": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/4DtHFQxC"
+   ]
+  },
+  "nashi_cape_atago": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/xO9x3DiD"
+   ]
+  },
+  "reilei.atyukikazemizuki": {
+   "0.6.1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/Ef13GSiC"
+   ]
+  },
+  "shenhe upper": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/ZekjgJSQ"
+   ]
+  },
+  "shenhe.casual": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/4athwL5C"
+   ]
+  },
+  "turime_face": {
+   "2.2": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/IO8ViZwQ"
+   ]
+  },
+  "volume.mods": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/de1DCRjT"
+   ]
+  },
+  "xiaogong": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/de1hHZpI"
+   ]
+  },
+  "xukmi.Shaders.FX": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/wDkhFZqI"
+   ]
+  },
+  "xukmi.Shaders.VanillaPlus": {
+   "1.3.1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/4K1VwDpL"
+   ]
+  },
+  "xukmi.Shaders.VanillaPlus.Tess": {
+   "0.0.0.4": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/0S1FhTLT"
+   ],
+   "0.0.0.5": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/APslnLQA"
+   ]
+  },
+  "youshu 绝区零 铃 clothes": {
+   "unknown": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/gH1lUbTA"
+   ]
+  },
+  "zhuy1": {
+   "1": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/NS9HFZgJ"
+   ]
+  },
+  "克洛琳德": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/gP830YYR"
+   ]
+  },
+  "卡莲-原罪猎人": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/4GljwZ6C"
+   ]
+  },
+  "猫宫又奈": {
+   "1.0": [
+    "https://mega.nz/folder/lH1wBT7D#tctJq280Jxi60bQCjN3Tkw/file/IXlXVb4Z"
+   ]
+  }
+ }
+}
