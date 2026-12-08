@@ -16,6 +16,8 @@ package scrapers
 //  4. folder links found there are added to the group, unless the folder is already listed
 //     in any group of the file (duplicates), and "newest_post" is moved to the newest result.
 //
+// Groups with a "thread" URL are not searched but read page by page, see forumthread.go.
+//
 // Nothing here checks that a folder holds mods. That is done when the folder is indexed
 // (hosted.go), which purges the links of these groups that don't lead to any.
 //
@@ -387,6 +389,11 @@ type forumScraper struct {
 	client   *forumClient
 	maxPages int
 	posts    map[string][]string // post key -> candidate strings, for every post of every page opened
+
+	// thread scraping (forumthread.go)
+	threadMaxPages int  // 0 = all pages
+	threadFull     bool // start at page 1 again
+	threadPages    map[string]*threadPageResult
 }
 
 func newForumScraper(delay time.Duration, maxPages int) *forumScraper {
@@ -527,12 +534,12 @@ func (s *forumScraper) runForumConfig(path string, kind forumKind) (added, failu
 	}
 	scrapedAny := false
 	for _, g := range cfg.Groups {
-		if g.searched() {
+		if g.searched() || g.threaded() {
 			scrapedAny = true
 		}
 	}
 	if !scrapedAny {
-		slog.Info("No group with a search URL in the config; nothing to scrape", "source", kind.name, "config", path)
+		slog.Info("No group with a search or thread URL in the config; nothing to scrape", "source", kind.name, "config", path)
 		return 0, 0
 	}
 
@@ -543,10 +550,16 @@ func (s *forumScraper) runForumConfig(path string, kind forumKind) (added, failu
 		}
 	}
 	for _, g := range cfg.Groups {
-		if !g.searched() {
+		var n int
+		var err error
+		switch {
+		case g.threaded():
+			n, err = s.scrapeThreadGroup(g, kind, known)
+		case g.searched():
+			n, err = s.scrapeGroup(g, kind, known)
+		default:
 			continue
 		}
-		n, err := s.scrapeGroup(g, kind, known)
 		added += n
 		if err != nil {
 			slog.Error("Forum group failed", "source", kind.name, "group", g.Name, "err", err)
@@ -577,6 +590,8 @@ func RunForum(args []string) (added, failures int) {
 	mediafireCfg := fs.String("mediafire-config", "config/mediafire.json", "MediaFire config (groups with a search URL are scraped)")
 	catboxCfg := fs.String("catbox-config", "config/catbox.json", "Catbox config (groups with a search URL are scraped)")
 	gofileCfg := fs.String("gofile-config", "config/gofile.json", "Gofile config (groups with a search URL are scraped)")
+	threadMax := fs.Int("thread-max-pages", 0, "most thread pages read per thread group and run (0 = all; the rest follows next run)")
+	threadFull := fs.Bool("thread-full", false, "read the threads from page 1 again")
 	kinds := fs.String("kinds", "mega,drive,pixeldrain,dropbox,mediafire,catbox,gofile", "which links to collect: mega, drive, pixeldrain, dropbox, mediafire, catbox, gofile (comma separated)")
 	_ = fs.Parse(args)
 	want := map[string]bool{}
@@ -585,6 +600,8 @@ func RunForum(args []string) (added, failures int) {
 	}
 
 	s := newForumScraper(*delay, max(1, *maxPages))
+	s.threadMaxPages = max(0, *threadMax)
+	s.threadFull = *threadFull
 	for _, c := range []struct {
 		path string
 		kind forumKind

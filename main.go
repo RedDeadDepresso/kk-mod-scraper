@@ -189,7 +189,11 @@ func main() {
 	}
 	forumFailures, bepisFailures, pixivFailures := 0, 0, 0
 	if len(kinds) > 0 {
-		_, forumFailures = scrapers.RunForum([]string{"-kinds", strings.Join(kinds, ",")})
+		forumArgs := []string{"-kinds", strings.Join(kinds, ",")}
+		if *fullFlag {
+			forumArgs = append(forumArgs, "-thread-full") // read the forum threads from page 1 again
+		}
+		_, forumFailures = scrapers.RunForum(forumArgs)
 		if enabled["bepis"] {
 			_, bepisFailures = scrapers.RunBepis(bepisArgs(), kinds)
 		}

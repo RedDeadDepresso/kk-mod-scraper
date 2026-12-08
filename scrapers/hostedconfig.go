@@ -16,6 +16,10 @@ package scrapers
 // indexer: links without mods are purged from it. A group without one is hand-maintained and
 // never loses links automatically. "newest_post" is where the forum scraper stops next time.
 //
+// A group with a "thread" URL is filled by reading every page of that thread (forumthread.go),
+// e.g. the card sharing thread or the mod search thread of kknow.cc. It is tidied up like a
+// searched group. "thread_page" / "thread_last_post" are where the scraper stopped.
+//
 // A group with a "source" is filled by a collector and is tidied up the same way:
 // "db.bepis.moe" by the Bepis scraper (bepis.go; "newest_card" is the newest cached card whose
 // bio and comments were read) and "pixiv" by the pixiv profile scraper (pixivprofiles.go;
@@ -44,6 +48,12 @@ type linkGroup struct {
 	Name       string      `json:"name"`
 	Search     string      `json:"search,omitempty"`
 	NewestPost *postMarker `json:"newest_post,omitempty"`
+	// Thread groups: every page of this thread is read, oldest first (forumthread.go).
+	// "thread_page" is the last page that was read completely, "thread_last_post" the newest
+	// post id seen; the next run starts one page before thread_page.
+	Thread         string `json:"thread,omitempty"`
+	ThreadPage     int    `json:"thread_page,omitempty"`
+	ThreadLastPost int    `json:"thread_last_post,omitempty"`
 	Source     string      `json:"source,omitempty"`      // filled by another scraper than the forum one: "db.bepis.moe"
 	NewestCard int         `json:"newest_card,omitempty"` // Bepis groups: how far the cached cards were read
 	// pixiv groups: "checked_at" of the newest profile that was read (RFC 3339, UTC)
@@ -53,10 +63,13 @@ type linkGroup struct {
 
 // scraped reports whether the group is maintained automatically (filled by a scraper, and
 // purged of links without mods by the indexer).
-func (g *linkGroup) scraped() bool { return g.Search != "" || g.Source != "" }
+func (g *linkGroup) scraped() bool { return g.Search != "" || g.Source != "" || g.Thread != "" }
 
 // searched reports whether the group is filled by a forum search.
 func (g *linkGroup) searched() bool { return g.Search != "" }
+
+// threaded reports whether the group is filled by reading every page of a forum thread.
+func (g *linkGroup) threaded() bool { return g.Thread != "" }
 
 type hostedConfig struct {
 	Groups []*linkGroup `json:"groups"`

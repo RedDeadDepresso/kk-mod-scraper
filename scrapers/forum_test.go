@@ -337,3 +337,137 @@ func mustURL(t *testing.T, s string) *url.URL {
 	}
 	return u
 }
+
+// ---------------------------------------------------------------------------
+// Thread scraping (forumthread.go)
+// ---------------------------------------------------------------------------
+
+func TestNormalizeThreadURL(t *testing.T) {
+	for in, want := range map[string]string{
+		"https://kknow.cc/threads/illusion-koikatu-mod-search-thread.1854/":        "https://kknow.cc/threads/illusion-koikatu-mod-search-thread.1854",
+		"https://kknow.cc/threads/illusion-koikatu-mod-search-thread.1854/page-7":  "https://kknow.cc/threads/illusion-koikatu-mod-search-thread.1854",
+		"https://kknow.cc/threads/illusion-koikatu-mod-search-thread.1854/page-7/": "https://kknow.cc/threads/illusion-koikatu-mod-search-thread.1854",
+	} {
+		if got, err := normalizeThreadURL(in); err != nil || got != want {
+			t.Errorf("%q: got %q, %v", in, got, err)
+		}
+	}
+	if _, err := normalizeThreadURL("not a url"); err == nil {
+		t.Error("bad URL accepted")
+	}
+}
+
+// fakeThread serves /threads/t.1/page-N with 2 posts per page and a page-nav saying 3 pages.
+func fakeThread(t *testing.T, pages map[int][]string, hits map[int]int) *httptest.Server {
+	t.Helper()
+	var mu sync.Mutex
+	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
+		var n int
+		if _, err := fmt.Sscanf(r.URL.Path, "/threads/t.1/page-%d", &n); err != nil {
+			http.NotFound(w, r)
+			return
+		}
+		mu.Lock()
+		hits[n]++
+		mu.Unlock()
+		bodies, ok := pages[n]
+		if !ok {
+			http.NotFound(w, r)
+			return
+		}
+		var arts []string
+		for i, b := range bodies {
+			quote := ""
+			if strings.HasPrefix(b, "Q:") { // a post that only quotes somebody else's link
+				quote = `<blockquote>` + b[2:] + `</blockquote>`
+				b = "same here"
+			}
+			arts = append(arts, post(n*10+i, b, quote))
+		}
+		fmt.Fprintf(w, `<html><body><input class="js-pageJumpPage" max="3">%s</body></html>`, strings.Join(arts, "\n"))
+	}))
+	t.Cleanup(srv.Close)
+	return srv
+}
+
+func TestThreadScrapeAllPagesAndIncremental(t *testing.T) {
+	hits := map[int]int{}
+	pages := map[int][]string{
+		1: {"https://mega.nz/folder/gvx2iLTD#eNPVAKMuM9WxM5lLjdJQPw", "Q:https://mega.nz/folder/lug3XBDZ#pRO7SGMg2_Xf6WROBKNEYg"},
+		2: {"https://pixeldrain.com/l/abcd1234 and https://mega.nz/folder/d8MxVI7Y#3A6ttLQVYc4kilelaL9OkQ", "thanks"},
+		3: {"https://drive.google.com/drive/folders/1E8TRD5lSUBrbeb_M4BSHPgMPqHYo8dLl"},
+	}
+	srv := fakeThread(t, pages, hits)
+	dir := t.TempDir()
+	megaPath := filepath.Join(dir, "mega.json")
+	drivePath := filepath.Join(dir, "drive.json")
+	thread := srv.URL + "/threads/t.1/"
+	writeGrouped(t, megaPath, fmt.Sprintf(`{"groups":[{"name":"manual","links":["https://mega.nz/folder/d8MxVI7Y#3A6ttLQVYc4kilelaL9OkQ"]},{"name":"thread","thread":%q,"links":[]}]}`, thread))
+	writeGrouped(t, drivePath, fmt.Sprintf(`{"groups":[{"name":"thread","thread":%q,"links":[]}]}`, thread))
+
+	s := newForumScraper(0, 10)
+	added, failures := s.runForumConfig(megaPath, forumMega)
+	// d8MxVI7Y is already in the manual group; the quoted lug3XBDZ belongs to another post
+	if failures != 0 || added != 1 {
+		t.Fatalf("mega: added=%d failures=%d", added, failures)
+	}
+	cfg, _ := loadHostedConfig(megaPath)
+	if got := cfg.Groups[1].Links; len(got) != 1 || got[0] != "https://mega.nz/folder/gvx2iLTD#eNPVAKMuM9WxM5lLjdJQPw" {
+		t.Fatalf("mega links: %v", got)
+	}
+	if g := cfg.Groups[1]; g.ThreadPage != 3 || g.ThreadLastPost != 30 {
+		t.Errorf("state: page=%d last=%d", g.ThreadPage, g.ThreadLastPost)
+	}
+	// the second config reuses the downloaded pages
+	if added, failures = s.runForumConfig(drivePath, forumDrive); failures != 0 || added != 1 {
+		t.Fatalf("drive: added=%d failures=%d", added, failures)
+	}
+	for p, n := range hits {
+		if n != 1 {
+			t.Errorf("page %d downloaded %d times", p, n)
+		}
+	}
+
+	// A later run starts one page before the last one read, and finds the new link there.
+	pages[3] = append(pages[3], "https://mega.nz/folder/5VEHASwB#C5H1mAAAAAAAAAAAAAAAAA")
+	for k := range hits {
+		delete(hits, k)
+	}
+	s2 := newForumScraper(0, 10)
+	if added, failures = s2.runForumConfig(megaPath, forumMega); failures != 0 || added != 1 {
+		t.Fatalf("second run: added=%d failures=%d", added, failures)
+	}
+	if hits[1] != 0 || hits[2] != 1 || hits[3] != 1 {
+		t.Errorf("second run pages: %v (want pages 2 and 3 only)", hits)
+	}
+}
+
+func TestThreadPageLimitAndFailure(t *testing.T) {
+	hits := map[int]int{}
+	pages := map[int][]string{
+		1: {"https://mega.nz/folder/gvx2iLTD#eNPVAKMuM9WxM5lLjdJQPw"},
+		2: {"https://mega.nz/folder/d8MxVI7Y#3A6ttLQVYc4kilelaL9OkQ"},
+		// page 3 is missing: a failure
+	}
+	srv := fakeThread(t, pages, hits)
+	path := filepath.Join(t.TempDir(), "mega.json")
+	writeGrouped(t, path, fmt.Sprintf(`{"groups":[{"name":"thread","thread":%q,"links":[]}]}`, srv.URL+"/threads/t.1"))
+
+	s := newForumScraper(0, 10)
+	s.threadMaxPages = 1
+	if added, failures := s.runForumConfig(path, forumMega); added != 1 || failures != 0 {
+		t.Fatalf("limited run: added=%d failures=%d", added, failures)
+	}
+	cfg, _ := loadHostedConfig(path)
+	if cfg.Groups[0].ThreadPage != 1 {
+		t.Fatalf("thread_page after a 1-page run: %d", cfg.Groups[0].ThreadPage)
+	}
+	added, failures := newForumScraper(0, 10).runForumConfig(path, forumMega)
+	if added != 1 || failures != 1 {
+		t.Fatalf("failing run: added=%d failures=%d (page 2 should be kept, page 3 fail)", added, failures)
+	}
+	cfg, _ = loadHostedConfig(path)
+	if cfg.Groups[0].ThreadPage != 2 || len(cfg.Groups[0].Links) != 2 {
+		t.Errorf("progress after failure: page=%d links=%v", cfg.Groups[0].ThreadPage, cfg.Groups[0].Links)
+	}
+}
