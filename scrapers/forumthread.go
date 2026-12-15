@@ -81,7 +81,7 @@ func parseThreadPosts(doc *goquery.Document) []threadPost {
 		id, _ := strconv.Atoi(m[1])
 		tp := threadPost{ID: id, Links: map[string][]string{}}
 		for _, k := range allForumKinds {
-			if l := k.linksIn(p.Cands); len(l) > 0 {
+			if l := k.postLinksIn(p.Cands); len(l) > 0 {
 				tp.Links[k.name] = l
 			}
 		}

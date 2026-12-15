@@ -1,6 +1,7 @@
 package scrapers
 
 import (
+	"encoding/base64"
 	"fmt"
 	"io"
 	"net/url"
@@ -469,5 +470,43 @@ func TestThreadPageLimitAndFailure(t *testing.T) {
 	cfg, _ = loadHostedConfig(path)
 	if cfg.Groups[0].ThreadPage != 2 || len(cfg.Groups[0].Links) != 2 {
 		t.Errorf("progress after failure: page=%d links=%v", cfg.Groups[0].ThreadPage, cfg.Groups[0].Links)
+	}
+}
+
+func TestFindBase64HiddenLinks(t *testing.T) {
+	const (
+		double = "YUhSMGNITTZMeTluYjJacGJHVXVhVzh2WkM5RFVsaGhTbWg0ZFE9PQ==" // base64(base64("https://gofile.io/d/CRXaJhxu"))
+		single = "aHR0cHM6Ly9nb2ZpbGUuaW8vZC9DUlhhSmh4dQ=="                 // base64("https://gofile.io/d/CRXaJhxu")
+	)
+	want := "https://gofile.io/d/CRXaJhxu"
+	for name, text := range map[string]string{
+		"double":    "onigumo3 - Win Marilyn\n" + double,
+		"single":    "pass: x " + single + " thanks",
+		"unpadded":  strings.TrimRight(single, "="),
+		"in a href": "https://kknow.cc/redirect?to=" + single,
+	} {
+		if got := forumGofile.postLinksIn([]string{text}); len(got) != 1 || got[0] != want {
+			t.Errorf("%s: got %v, want [%s]", name, got, want)
+		}
+	}
+	// the same link in plain text and encoded is reported once
+	if got := forumGofile.postLinksIn([]string{want + " " + double}); len(got) != 1 {
+		t.Errorf("duplicate: %v", got)
+	}
+	// ordinary text and real links of other hosts do not produce links
+	if got := forumGofile.postLinksIn([]string{"internationalizationcharacteristics https://mega.nz/folder/AbCdEfGh#0123456789abcdefghijkl"}); len(got) != 0 {
+		t.Errorf("false positive: %v", got)
+	}
+	// a hidden Mega folder is found by the Mega finder
+	hidden := base64.StdEncoding.EncodeToString([]byte("https://mega.nz/folder/AbCdEfGh#0123456789abcdefghijkl"))
+	if got := forumMega.postLinksIn([]string{hidden}); len(got) != 1 || got[0] != "https://mega.nz/folder/AbCdEfGh#0123456789abcdefghijkl" {
+		t.Errorf("mega: %v", got)
+	}
+}
+
+func TestBase64OnlyForForumPosts(t *testing.T) {
+	const single = "aHR0cHM6Ly9nb2ZpbGUuaW8vZC9DUlhhSmh4dQ=="
+	if got := forumGofile.linksIn([]string{single}); len(got) != 0 {
+		t.Errorf("plain linksIn must not decode base64: %v", got)
 	}
 }

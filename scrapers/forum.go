@@ -116,8 +116,15 @@ var (
 
 // linksIn finds the folder links in the candidate strings of a post (hrefs and text). A
 // candidate is also tried percent-decoded, which covers links wrapped in a redirect/proxy
-// URL. Result: canonical links, no duplicates, in order of appearance.
-func (k forumKind) linksIn(cands []string) []string {
+// URL; for forum posts (postLinksIn) also base64-decoded, once or several times over. Result: canonical links, no duplicates, in order of appearance.
+func (k forumKind) linksIn(cands []string) []string { return k.findLinks(cands, false) }
+
+// postLinksIn is linksIn for the posts of the forum (search results and threads), which also
+// looks into base64 tokens (see base64links.go). The Bepis, pixiv and Telegram collectors use
+// plain linksIn.
+func (k forumKind) postLinksIn(cands []string) []string { return k.findLinks(cands, true) }
+
+func (k forumKind) findLinks(cands []string, hidden bool) []string {
 	var out []string
 	seen := map[string]bool{}
 	add := func(s string) {
@@ -130,6 +137,11 @@ func (k forumKind) linksIn(cands []string) []string {
 	}
 	for _, c := range cands {
 		add(c)
+		if hidden {
+			for _, d := range base64Decoded(c) { // links hidden as base64 (see base64links.go)
+				add(d)
+			}
+		}
 		if strings.Contains(c, "%") {
 			dec := c
 			for i := 0; i < 2; i++ {
@@ -504,7 +516,7 @@ func (s *forumScraper) scrapeGroup(g *linkGroup, kind forumKind, known map[strin
 			failed++
 			continue
 		}
-		for _, link := range kind.linksIn(cands) {
+		for _, link := range kind.postLinksIn(cands) {
 			id, err := kind.id(link)
 			if err != nil || known[id] {
 				continue
