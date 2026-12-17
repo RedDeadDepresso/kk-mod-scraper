@@ -8,9 +8,9 @@
       "name": "kknow.cc",
       "search": "https://kknow.cc/search/?q=https%3A%2F%2Fdrive.google.com\u0026o=date",
       "newest_post": {
-        "id": "post-97448",
-        "url": "https://kknow.cc/threads/illusion-koikatu-card-sharing-request-thread-2-0-restart.6/post-97448",
-        "time": "2026-12-04T08:02:34Z"
+        "id": "post-98965",
+        "url": "https://kknow.cc/threads/illusion-koikatu-mod-search-thread.1854/post-98965",
+        "time": "2026-12-16T06:52:50Z"
       },
       "links": [
         "https://drive.google.com/drive/folders/1AOK697lIt5EFQRkU2gy0UJFZ9NKs8TEA",
@@ -51,17 +51,40 @@
     {
       "name": "kknow.cc card sharing thread",
       "thread": "https://kknow.cc/threads/illusion-koikatu-card-sharing-request-thread-2-0-restart.6",
-      "links": []
+      "thread_page": 1992,
+      "thread_last_post": 99080,
+      "links": [
+        "https://drive.google.com/drive/folders/1v2Is5C8HbHvnxeBZ7_xZO2if0NfO64AY",
+        "https://drive.google.com/file/d/17PBPsgXMLaDyF2Yl1YRWbmfL3AAXM-Y-/view",
+        "https://drive.google.com/drive/folders/11rpc8g0R7GqBki121CPAehNjmWDmZb3N",
+        "https://drive.google.com/file/d/1kYCE8y4BDAklgXukHhS4ks2Ou28BV_zV/view",
+        "https://drive.google.com/drive/folders/1cKZGX8gltkpNQIOpBu5yg4RKviIxuydd",
+        "https://drive.google.com/drive/folders/10giUFawkyuZJ4BtilOPZg8BPRMICZUHE",
+        "https://drive.google.com/file/d/1ARxy8IubX2v2wf23bbkpSB4f8H5BseLL/view",
+        "https://drive.google.com/drive/folders/1HbhoVmw6nkiwS5jGUXNMZmvVJmjzwZ4m",
+        "https://drive.google.com/drive/folders/1_pmWPShhDI_NC8ZNFymyoFezpjHm3Cx1",
+        "https://drive.google.com/drive/folders/1nBUayy19MLoPgo7kGieZZ3DJlzvHhcSd",
+        "https://drive.google.com/drive/folders/1A-fJvPhslIXSxtprFmUwHkOl_Xx_ogfG",
+        "https://drive.google.com/file/d/1bw7rR0HwutKaP7LOOzQNxnInt0yNJGG3/view",
+        "https://drive.google.com/file/d/1CTBuDOZbRjWO5NEQ586HQc6Tizi5V90j/view"
+      ]
     },
     {
       "name": "kknow.cc mod search thread",
       "thread": "https://kknow.cc/threads/illusion-koikatu-mod-search-thread.1854",
-      "links": []
+      "thread_page": 96,
+      "thread_last_post": 99061,
+      "links": [
+        "https://drive.google.com/file/d/1mpWvWfP5etCUeARhfs9Z-Yz_xYI7O_vK/view",
+        "https://drive.google.com/drive/folders/1g0l1ISA8gT8PPzXV1I1iSlcZNVskr4Su",
+        "https://drive.google.com/drive/folders/1_e8ye5mh33vPEnlv7pqaSfQv4B9xCuTo",
+        "https://drive.google.com/file/d/1rHUnRKGtcT7AXYHbNOAKmSp_msA6v9K1/view"
+      ]
     },
     {
       "name": "db.bepis.moe",
       "source": "db.bepis.moe",
-      "newest_card": 403130,
+      "newest_card": 403674,
       "links": [
         "https://drive.google.com/file/d/1qJfK788U_ZWbE_cZLCNx9aygUyYVLAQz/view",
         "https://drive.google.com/file/d/1bmPWKBuo0-JKjCKFwixIbHIvRpIBLhPd/view",
@@ -129,7 +152,7 @@
     {
       "name": "pixiv",
       "source": "pixiv",
-      "newest_profile": "2026-12-07T04:58:58Z",
+      "newest_profile": "2026-12-17T00:32:34Z",
       "links": [
         "https://drive.google.com/drive/folders/1kVaI2sylO34dUyUcKvqSfLK_OHket8Oy",
         "https://drive.google.com/drive/folders/1AT3t5_R6XMKQgDS3QG2MGLvNAGEhQQSR",

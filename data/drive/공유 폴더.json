@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-02T02:54:51",
- "count": 9,
+ "generated": "2026-12-17T05:21:39",
+ "count": 10,
  "guids": {
   "AylaHat": {
    "unknown": [
@@ -35,6 +35,11 @@
   "Vela_Hair": {
    "1.0": [
     "https://drive.google.com/file/d/1LMrI5E8j8YmNdPa1OL_ZFwxKaq0b7CcO/view"
+   ]
+  },
+  "local.ara.asura.bodyfit": {
+   "1.0.1": [
+    "https://drive.google.com/file/d/1YURV4ktr_JGoUGu6R3SUCVcE9_k8-wp-/view"
    ]
   },
   "local.bow999.oc.twintail.dynamic": {

@@ -33,17 +33,23 @@
     {
       "name": "kknow.cc card sharing thread",
       "thread": "https://kknow.cc/threads/illusion-koikatu-card-sharing-request-thread-2-0-restart.6",
-      "links": []
+      "thread_page": 1992,
+      "thread_last_post": 99080,
+      "links": [
+        "https://www.mediafire.com/file/oa22fp8bwo5mmss"
+      ]
     },
     {
       "name": "kknow.cc mod search thread",
       "thread": "https://kknow.cc/threads/illusion-koikatu-mod-search-thread.1854",
+      "thread_page": 96,
+      "thread_last_post": 99061,
       "links": []
     },
     {
       "name": "db.bepis.moe",
       "source": "db.bepis.moe",
-      "newest_card": 403130,
+      "newest_card": 403674,
       "links": [
         "https://www.mediafire.com/file/ozen2amab46hoj6",
         "https://www.mediafire.com/folder/wn6706mrelwhp6d",
@@ -244,7 +250,7 @@
     {
       "name": "pixiv",
       "source": "pixiv",
-      "newest_profile": "2026-12-07T04:58:58Z",
+      "newest_profile": "2026-12-17T00:32:34Z",
       "links": [
         "https://www.mediafire.com/folder/u0i7ijlqg4gus"
       ]

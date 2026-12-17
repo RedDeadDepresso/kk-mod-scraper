@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-22T10:33:22",
- "count": 36,
+ "generated": "2026-12-17T05:22:37",
+ "count": 43,
  "guids": {
   "Az.Shader.Fur": {
    "1.1.1": [
@@ -20,6 +20,11 @@
   "Genshin objects and monsters": {
    "1.0": [
     "https://drive.google.com/file/d/1UjdGLzj0wsPuP6KE34iT32jM-2k7a7nD/view"
+   ]
+  },
+  "HB.toph.hair": {
+   "1.0": [
+    "https://drive.google.com/file/d/1rHUnRKGtcT7AXYHbNOAKmSp_msA6v9K1/view"
    ]
   },
   "Istia_vrc chiffon": {
@@ -62,6 +67,11 @@
     "https://drive.google.com/file/d/164yVsIgY8r52mMRw94lxeZlksQE5FnG4/view"
    ]
   },
+  "Yanfeihead": {
+   "1.0": [
+    "https://drive.google.com/file/d/17PBPsgXMLaDyF2Yl1YRWbmfL3AAXM-Y-/view"
+   ]
+  },
   "[Ltsuki]MakiParade": {
    "1.0.0": [
     "https://drive.google.com/file/d/1T7zUhgy6o7qI9Mb8F9_-c-0Z592LgGMf/view"
@@ -80,6 +90,26 @@
   "[Makise]YeLan": {
    "1": [
     "https://drive.google.com/file/d/1qJfK788U_ZWbE_cZLCNx9aygUyYVLAQz/view"
+   ]
+  },
+  "[SAL]Cerydrahead": {
+   "1": [
+    "https://drive.google.com/file/d/1ARxy8IubX2v2wf23bbkpSB4f8H5BseLL/view"
+   ]
+  },
+  "[SAL]Colleihead": {
+   "1.0": [
+    "https://drive.google.com/file/d/1CTBuDOZbRjWO5NEQ586HQc6Tizi5V90j/view"
+   ]
+  },
+  "[SAL]KizunaAIhead": {
+   "1": [
+    "https://drive.google.com/file/d/1bw7rR0HwutKaP7LOOzQNxnInt0yNJGG3/view"
+   ]
+  },
+  "[SAL]Vivianhead": {
+   "1": [
+    "https://drive.google.com/file/d/1kYCE8y4BDAklgXukHhS4ks2Ou28BV_zV/view"
    ]
   },
   "[纸鸢]奈芙尔": {
@@ -145,6 +175,11 @@
   "map": {
    "1.0": [
     "https://drive.google.com/file/d/14ZvrTCOSplyt3OtQ9xiPd_wOmurGLIaL/view"
+   ]
+  },
+  "map1": {
+   "1.0": [
+    "https://drive.google.com/file/d/1mpWvWfP5etCUeARhfs9Z-Yz_xYI7O_vK/view"
    ]
   },
   "nakay.Top jacket-hareacc": {
