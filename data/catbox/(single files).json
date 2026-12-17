@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T06:29:07",
- "count": 131,
+ "generated": "2026-12-17T09:48:42",
+ "count": 136,
  "guids": {
   "A-fan.Rietta_2_mods": {
    "1.5": [
@@ -110,6 +110,11 @@
     "https://files.catbox.moe/h4n3ie.zipmod"
    ]
   },
+  "FGOA_BB": {
+   "1.0": [
+    "https://files.catbox.moe/h6gu5l.zipmod"
+   ]
+  },
   "Face Fixes2": {
    "2.0": [
     "https://files.catbox.moe/hci6ky.zipmod"
@@ -174,6 +179,11 @@
    "1.0": [
     "https://files.catbox.moe/5jq734.zipmod",
     "https://files.catbox.moe/kyrfu3.zipmod"
+   ]
+  },
+  "Merce_accs": {
+   "1.0": [
+    "https://files.catbox.moe/ipc65c.zipmod"
    ]
   },
   "Minami Shiunji": {
@@ -247,6 +257,11 @@
   "Vepley": {
    "1.0": [
     "https://files.catbox.moe/6q3r75.zipmod"
+   ]
+  },
+  "Vintage_Trousers_Jeans_Blue_123_123": {
+   "1.0": [
+    "https://files.catbox.moe/e0b8y1.zipmod"
    ]
   },
   "WhateverTheFuckHolder": {
@@ -342,6 +357,16 @@
   "[ZNany]げのげ式初音ミク_head": {
    "1.1": [
     "https://files.catbox.moe/txb29b.zipmod"
+   ]
+  },
+  "[kyonko]HUOHUO_hair": {
+   "1.1": [
+    "https://files.catbox.moe/5g6zct.zipmod"
+   ]
+  },
+  "[kyonko]Herta_hair": {
+   "1.0": [
+    "https://files.catbox.moe/9d6a9j.zipmod"
    ]
   },
   "[moonlight]佩丽卡-默认-[2025.10.31]": {
