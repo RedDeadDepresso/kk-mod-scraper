@@ -1,0 +1,51 @@
+{
+ "generated": "2026-12-17T01:18:48",
+ "count": 9,
+ "guids": {
+  "Leprosky.Billy.clothes": {
+   "1.0.6": [
+    "https://gofile.io/d/QPwCKtui#f569abd1-336c-4022-b42b-b6a96257c43b"
+   ]
+  },
+  "Leprosky.Billy.hair": {
+   "1.0.0": [
+    "https://gofile.io/d/QPwCKtui#92f7e480-c75f-4463-b5a7-4ae35138f39b"
+   ]
+  },
+  "Leprosky.Billy.head": {
+   "1.0.0": [
+    "https://gofile.io/d/QPwCKtui#8f5751be-585d-4cda-b5d0-2a35d44d0f8f"
+   ]
+  },
+  "Leprosky.Emily.head": {
+   "0.2.7": [
+    "https://gofile.io/d/QPwCKtui#ac5012fb-2b6d-4f53-bced-13172408c2bb"
+   ]
+  },
+  "Leprosky.Emily.headwear": {
+   "0.1.0": [
+    "https://gofile.io/d/QPwCKtui#f2176d90-65cf-4a7d-a20d-b15d073fabae"
+   ]
+  },
+  "Leprosky.Emily.outfit": {
+   "0.1.1": [
+    "https://gofile.io/d/QPwCKtui#01f92f36-32b6-4dc5-8062-835d4fdeef8d"
+   ]
+  },
+  "Leprosky.Emily.top": {
+   "0.1.4": [
+    "https://gofile.io/d/QPwCKtui#e4197b65-d4fc-4de4-b330-1c7e4609ccec"
+   ]
+  },
+  "Leprosky.Fighter.head": {
+   "1.0.9": [
+    "https://gofile.io/d/QPwCKtui#bc782dd9-1334-4bbd-a555-1e4bd0853f52"
+   ]
+  },
+  "Leprosky.Fighter.outfit": {
+   "1.0.13": [
+    "https://gofile.io/d/QPwCKtui#dd0b1647-f8d0-4421-9c5a-45ec47926e97"
+   ]
+  }
+ }
+}
