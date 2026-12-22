@@ -8,9 +8,9 @@
       "name": "kknow.cc",
       "search": "https://kknow.cc/search/?q=https%3A%2F%2Fgofile.io\u0026o=date",
       "newest_post": {
-        "id": "post-99670",
-        "url": "https://kknow.cc/threads/illusion-koikatu-card-sharing-request-thread-2-0-restart.6/post-99670",
-        "time": "2026-12-21T09:32:53Z"
+        "id": "post-99805",
+        "url": "https://kknow.cc/threads/illusion-koikatu-card-sharing-request-thread-2-0-restart.6/post-99805",
+        "time": "2026-12-22T09:25:37Z"
       },
       "links": [
         "https://gofile.io/d/aM0yvE5q",
@@ -40,8 +40,6 @@
         "https://gofile.io/d/RXdqAMn4",
         "https://gofile.io/d/oM1tJawH",
         "https://gofile.io/d/RKfGgDw9",
-        "https://gofile.io/d/KePKeXsM",
-        "https://gofile.io/d/TXLQyx5E",
         "https://gofile.io/d/chgTM1jQ",
         "https://gofile.io/d/4bpm2ZPj",
         "https://gofile.io/d/uVfS9o7F",
@@ -84,14 +82,19 @@
         "https://gofile.io/d/uJDfwsgE",
         "https://gofile.io/d/9NjCocEy",
         "https://gofile.io/d/1wug1lBJ",
-        "https://gofile.io/d/rG9eFUro"
+        "https://gofile.io/d/rG9eFUro",
+        "https://gofile.io/d/MmIs4Rs5",
+        "https://gofile.io/d/pzy65pmv",
+        "https://gofile.io/d/GYVBT87f",
+        "https://gofile.io/d/zubQOEIw",
+        "https://gofile.io/d/UR2DUESM"
       ]
     },
     {
       "name": "kknow.cc card sharing thread",
       "thread": "https://kknow.cc/threads/illusion-koikatu-card-sharing-request-thread-2-0-restart.6",
-      "thread_page": 2005,
-      "thread_last_post": 99670,
+      "thread_page": 2007,
+      "thread_last_post": 99807,
       "links": [
         "https://gofile.io/d/Gdma2m",
         "https://gofile.io/d/fOFplf",
@@ -112,13 +115,13 @@
       "name": "kknow.cc mod search thread",
       "thread": "https://kknow.cc/threads/illusion-koikatu-mod-search-thread.1854",
       "thread_page": 96,
-      "thread_last_post": 99627,
+      "thread_last_post": 99798,
       "links": []
     },
     {
       "name": "db.bepis.moe",
       "source": "db.bepis.moe",
-      "newest_card": 404056,
+      "newest_card": 404117,
       "links": [
         "https://gofile.io/d/Ou7xAXL7"
       ]
@@ -126,7 +129,7 @@
     {
       "name": "pixiv",
       "source": "pixiv",
-      "newest_profile": "2026-12-21T06:38:28Z",
+      "newest_profile": "2026-12-22T07:30:35Z",
       "links": []
     }
   ]
