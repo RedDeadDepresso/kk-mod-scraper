@@ -8,9 +8,9 @@
       "name": "kknow.cc",
       "search": "https://kknow.cc/search/?q=https%3A%2F%2Fgofile.io\u0026o=date",
       "newest_post": {
-        "id": "post-99805",
-        "url": "https://kknow.cc/threads/illusion-koikatu-card-sharing-request-thread-2-0-restart.6/post-99805",
-        "time": "2026-12-22T09:25:37Z"
+        "id": "post-99932",
+        "url": "https://kknow.cc/threads/illusion-koikatu-card-sharing-request-thread-2-0-restart.6/post-99932",
+        "time": "2026-12-23T09:09:05Z"
       },
       "links": [
         "https://gofile.io/d/aM0yvE5q",
@@ -29,10 +29,8 @@
         "https://gofile.io/d/V5jt2Fu8",
         "https://gofile.io/d/GrfsEqL4",
         "https://gofile.io/d/UDAQw0WK",
-        "https://gofile.io/d/xbSuV1pC",
         "https://gofile.io/d/C7EFM6qM",
         "https://gofile.io/d/XjLlNySU",
-        "https://gofile.io/d/1Up842Hp",
         "https://gofile.io/d/jrjCxXKk",
         "https://gofile.io/d/y6aOCmux",
         "https://gofile.io/d/h0P33Gqs",
@@ -87,14 +85,23 @@
         "https://gofile.io/d/pzy65pmv",
         "https://gofile.io/d/GYVBT87f",
         "https://gofile.io/d/zubQOEIw",
-        "https://gofile.io/d/UR2DUESM"
+        "https://gofile.io/d/UR2DUESM",
+        "https://gofile.io/d/weYrMITM",
+        "https://gofile.io/d/ZOcBVqSP",
+        "https://gofile.io/d/ahipVcIu",
+        "https://gofile.io/d/zt0hCEh5",
+        "https://gofile.io/d/7sYgbbcD",
+        "https://gofile.io/d/hsfYNC3r",
+        "https://gofile.io/d/L4zp9KfW",
+        "https://gofile.io/d/OZpM3UKn",
+        "https://gofile.io/d/TVp8wbW5"
       ]
     },
     {
       "name": "kknow.cc card sharing thread",
       "thread": "https://kknow.cc/threads/illusion-koikatu-card-sharing-request-thread-2-0-restart.6",
-      "thread_page": 2007,
-      "thread_last_post": 99807,
+      "thread_page": 2010,
+      "thread_last_post": 99933,
       "links": [
         "https://gofile.io/d/Gdma2m",
         "https://gofile.io/d/fOFplf",
@@ -104,24 +111,24 @@
         "https://gofile.io/d/0aeUz4",
         "https://gofile.io/d/MteGXXVR",
         "https://gofile.io/d/xqa7apcb",
-        "https://gofile.io/d/LMa5ighQ",
         "https://gofile.io/d/30xcYCZK",
         "https://gofile.io/d/QPwCKtui",
         "https://gofile.io/d/cRaBDdlw",
-        "https://gofile.io/d/1GSWzmfD"
+        "https://gofile.io/d/1GSWzmfD",
+        "https://gofile.io/d/rlT9twuK"
       ]
     },
     {
       "name": "kknow.cc mod search thread",
       "thread": "https://kknow.cc/threads/illusion-koikatu-mod-search-thread.1854",
-      "thread_page": 96,
-      "thread_last_post": 99798,
+      "thread_page": 97,
+      "thread_last_post": 99867,
       "links": []
     },
     {
       "name": "db.bepis.moe",
       "source": "db.bepis.moe",
-      "newest_card": 404117,
+      "newest_card": 404143,
       "links": [
         "https://gofile.io/d/Ou7xAXL7"
       ]
@@ -129,7 +136,7 @@
     {
       "name": "pixiv",
       "source": "pixiv",
-      "newest_profile": "2026-12-22T07:30:35Z",
+      "newest_profile": "2026-12-23T06:48:26Z",
       "links": []
     }
   ]
