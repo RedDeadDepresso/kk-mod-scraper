@@ -8,9 +8,9 @@
       "name": "kknow.cc",
       "search": "https://kknow.cc/search/?q=https%3A%2F%2Fpixeldrain.com\u0026o=date",
       "newest_post": {
-        "id": "post-99383",
-        "url": "https://kknow.cc/threads/illusion-koikatu-card-sharing-request-thread-2-0-restart.6/post-99383",
-        "time": "2026-12-19T04:50:21Z"
+        "id": "post-100040",
+        "url": "https://kknow.cc/threads/illusion-koikatu-card-sharing-request-thread-2-0-restart.6/post-100040",
+        "time": "2026-12-24T06:54:07Z"
       },
       "links": [
         "https://pixeldrain.com/u/sYVsUc1N",
@@ -20,21 +20,21 @@
     {
       "name": "kknow.cc card sharing thread",
       "thread": "https://kknow.cc/threads/illusion-koikatu-card-sharing-request-thread-2-0-restart.6",
-      "thread_page": 2010,
-      "thread_last_post": 99933,
+      "thread_page": 2012,
+      "thread_last_post": 100050,
       "links": []
     },
     {
       "name": "kknow.cc mod search thread",
       "thread": "https://kknow.cc/threads/illusion-koikatu-mod-search-thread.1854",
       "thread_page": 97,
-      "thread_last_post": 99867,
+      "thread_last_post": 100039,
       "links": []
     },
     {
       "name": "db.bepis.moe",
       "source": "db.bepis.moe",
-      "newest_card": 404143,
+      "newest_card": 404181,
       "links": [
         "https://pixeldrain.com/u/KbYwcz3L",
         "https://pixeldrain.com/u/wcyeNZiZ",
@@ -44,7 +44,7 @@
     {
       "name": "pixiv",
       "source": "pixiv",
-      "newest_profile": "2026-12-23T06:48:26Z",
+      "newest_profile": "2026-12-24T06:54:38Z",
       "links": []
     }
   ]
