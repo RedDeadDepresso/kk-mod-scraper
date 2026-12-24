@@ -103,7 +103,7 @@ func TestMegaFileLinks(t *testing.T) {
 		t.Fatal(err)
 	}
 	var idx struct {
-		Guids map[string][]string `json:"guids"`
+		Guids guidIndex `json:"guids"`
 	}
 	json.Unmarshal(data, &idx)
 	if urls := idx.Guids.flatURLs("com.test.single"); len(urls) != 1 || urls[0] != fileLink(good) {
@@ -155,8 +155,8 @@ func TestDriveFileLinks(t *testing.T) {
 	}
 }
 
-// A 403 keeps the link: a blocked file link, and a folder whose files are all blocked, must
-// not be purged from a scraped group (only "not found" purges).
+// A 403 stops the Drive run, so no link may be purged from a scraped group: neither the
+// blocked ones nor one that could not be checked afterwards.
 func TestDrive403KeepsLinks(t *testing.T) {
 	t.Setenv("GOOGLE_API_KEY", "testkey")
 	d := newFakeDrive(t)
@@ -171,16 +171,16 @@ func TestDrive403KeepsLinks(t *testing.T) {
 
 	fileLink := "https://drive.google.com/file/d/" + blockedFile + "/view"
 	folderLink := "https://drive.google.com/drive/folders/" + folder
-	goneLink := "https://drive.google.com/file/d/" + missing + "/view" // the API answers 404
+	goneLink := "https://drive.google.com/file/d/" + missing + "/view" // would answer 404, but is not reached
 	dir := t.TempDir()
 	path := filepath.Join(dir, "config", "drive.json")
 	writeGrouped(t, path, fmt.Sprintf(`{"groups":[{"name":"kknow.cc","search":"https://kknow.cc/search/?q=x","links":[%q,%q,%q]}]}`, fileLink, folderLink, goneLink))
 	_, failures := buildHostedIndexes(hostedOptions{configPath: path, dataDir: filepath.Join(dir, "i"), cacheDir: filepath.Join(dir, "c"), maxURLs: 4, workers: 2}, driveProvider{})
-	if failures != 0 {
+	if failures != 2 { // the first 403 stops the Drive run: folder and single files both count
 		t.Fatalf("failures=%d", failures)
 	}
 	cfg, _ := loadHostedConfig(path)
-	if got := cfg.Groups[0].Links; len(got) != 2 || got[0] != fileLink || got[1] != folderLink {
-		t.Errorf("links: %v (the 403 file and folder must stay, only the 404 file is purged)", got)
+	if got := cfg.Groups[0].Links; len(got) != 3 || got[0] != fileLink || got[1] != folderLink || got[2] != goneLink {
+		t.Errorf("links: %v (all must stay: nothing is checked, so nothing purged, after the 403)", got)
 	}
 }

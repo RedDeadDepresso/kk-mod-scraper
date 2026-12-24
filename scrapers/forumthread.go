@@ -1,7 +1,7 @@
 package scrapers
 
 // Reads a whole forum thread page by page (oldest first) and collects the file hosting links of
-// its posts: Mega, Google Drive, Pixeldrain, Dropbox, MediaFire, Catbox and Gofile. Unlike the
+// its posts: Mega, Google Drive, Pixeldrain, MediaFire, Catbox and Gofile. Unlike the
 // forum search (forum.go), which only sees what the search index returns, this visits every post
 // of the thread, so no link is missed. It is how the card sharing thread and the mod search
 // thread of kknow.cc are scraped:
@@ -42,7 +42,7 @@ var (
 	threadPostKeyRe    = regexp.MustCompile(`^post-(\d+)$`)
 
 	// every kind of link, so a page is parsed once for all of them
-	allForumKinds = []forumKind{forumMega, forumDrive, forumPixeldrain, forumDropbox, forumMediaFire, forumCatbox, forumGofile}
+	allForumKinds = []forumKind{forumMega, forumDrive, forumPixeldrain, forumMediaFire, forumCatbox, forumGofile}
 )
 
 // threadPost is one post of a thread page and its links, by kind of host.

@@ -1,6 +1,6 @@
 package scrapers
 
-// Collects Mega, Google Drive, Pixeldrain, Dropbox, MediaFire, Catbox and Gofile links from the
+// Collects Mega, Google Drive, Pixeldrain, MediaFire, Catbox and Gofile links from the
 // Telegram links that kk-author-scraper found in its chats, and files them in the config of the
 // folder scrapers (config/mega.json, ...), like the Bepis (bepis.go) and pixiv (pixivprofiles.go)
 // collectors.

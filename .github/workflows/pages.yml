@@ -47,12 +47,12 @@ jobs:
           mkdir -p _site/indices
           # The folder is called data/ in the repo, but the site keeps publishing it under /indices/.
           cp -r data/. _site/indices/
-          # data/mega/*.json, data/drive/*.json and data/pixeldrain/*.json, data/dropbox/*.json, data/mediafire/*.json and data/catbox/*.json and data/gofile/*.json are
+          # data/mega/*.json, data/drive/*.json and data/pixeldrain/*.json, data/mediafire/*.json and data/catbox/*.json and data/gofile/*.json are
           # published merged, as mod.json, rather than as separate files.
-          rm -rf _site/indices/mega _site/indices/drive _site/indices/pixeldrain _site/indices/dropbox _site/indices/mediafire _site/indices/catbox _site/indices/gofile
+          rm -rf _site/indices/mega _site/indices/drive _site/indices/pixeldrain _site/indices/mediafire _site/indices/catbox _site/indices/gofile
 
           # mod.json: {"<guid>": [{"version": "1.2", "mega": [link, ...], "drive": [...], "pixeldrain": [...],
-          #            "dropbox": [...], "mediafire": [...], "catbox": [...], "gofile": [...], "telegram": [...]}, ...]}
+          #            "mediafire": [...], "catbox": [...], "gofile": [...], "telegram": [...]}, ...]}
           #  - One entry per version, newest first; an entry whose version is unknown ("version": "unknown")
           #    is always last. Every entry has all eight hosts; a host without a link has an empty list.
           #  - Versions are normalized (internal/siteindex/version.go): "1", "v1.0", "1.00" and "1.0.0"

@@ -15,6 +15,7 @@ import (
 	"net/http/httptest"
 	"os"
 	"path/filepath"
+	"reflect"
 	"strings"
 	"sync/atomic"
 	"testing"
@@ -319,14 +320,12 @@ func TestBuildMegaIndexesEndToEnd(t *testing.T) {
 	if idx.Count != 2 {
 		t.Errorf("index header: %+v", idx)
 	}
-	want := map[string][]string{
-		"com.test.small": {link.fileURL("AAAAAAAA")},
-		"com.test.big":   {link.fileURL("BBBBBBBB"), link.fileURL("CCCCCCCC")}, // newest version first
+	want := guidIndex{
+		"com.test.small": {"1.0": {link.fileURL("AAAAAAAA")}},
+		"com.test.big":   {"2.1": {link.fileURL("BBBBBBBB")}, "1.9": {link.fileURL("CCCCCCCC")}},
 	}
-	for g, urls := range want {
-		if strings.Join(idx.Guids.flatURLs(g), ",") != strings.Join(urls, ",") {
-			t.Errorf("%s: got %v want %v", g, idx.Guids.flatURLs(g), urls)
-		}
+	if !reflect.DeepEqual(idx.Guids, want) {
+		t.Errorf("index: got %v want %v", idx.Guids, want)
 	}
 	if _, err := os.Stat(cachePath); err != nil {
 		t.Errorf("per-folder cache missing: %v", err)

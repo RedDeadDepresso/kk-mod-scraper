@@ -1,6 +1,6 @@
 package scrapers
 
-// Collects Mega, Google Drive, Pixeldrain, Dropbox, MediaFire, Catbox and Gofile links from
+// Collects Mega, Google Drive, Pixeldrain, MediaFire, Catbox and Gofile links from
 // the bios and comments of the cards on db.bepis.moe and files them in the config of the
 // folder scrapers (config/mega.json, config/drive.json, ...), next to the forum links.
 //
@@ -161,7 +161,6 @@ var bepisKinds = map[string]forumKind{
 	megaKind:       forumMega,
 	driveKind:      forumDrive,
 	pixeldrainKind: forumPixeldrain,
-	dropboxKind:    forumDropbox,
 	mediafireKind:  forumMediaFire,
 	catboxKind:     forumCatbox,
 	gofileKind:     forumGofile,

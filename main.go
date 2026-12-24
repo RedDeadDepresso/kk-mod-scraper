@@ -97,7 +97,6 @@ func sources() []source {
 		{"mega", func() (int, int) { return scrapers.RunMega(runArgs()) }},
 		{"drive", func() (int, int) { return scrapers.RunDrive(runArgs()) }},
 		{"pixeldrain", func() (int, int) { return scrapers.RunPixeldrain(runArgs()) }},
-		{"dropbox", func() (int, int) { return scrapers.RunDropbox(runArgs()) }},
 		{"mediafire", func() (int, int) { return scrapers.RunMediaFire(runArgs()) }},
 		{"catbox", func() (int, int) { return scrapers.RunCatbox(runArgs()) }},
 		{"gofile", func() (int, int) { return scrapers.RunGofile(runArgs()) }},
@@ -108,7 +107,7 @@ func sources() []source {
 // forumKinds are the sources whose links are collected from the forum (see scrapers/forum.go)
 // from the Bepis cards (see scrapers/bepis.go) and from the pixiv profiles (see scrapers/pixivprofiles.go): they are only collected for the kinds of
 // links whose source is enabled.
-var forumKinds = []string{"mega", "drive", "pixeldrain", "dropbox", "mediafire", "catbox", "gofile"}
+var forumKinds = []string{"mega", "drive", "pixeldrain", "mediafire", "catbox", "gofile"}
 
 // enabledSources decides which sources run: the -sources flag, else the SCRAPE_SOURCES
 // environment variable (in GitHub Actions: the repository variable of that name), else all.

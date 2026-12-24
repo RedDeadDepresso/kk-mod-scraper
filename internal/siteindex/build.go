@@ -10,7 +10,7 @@ import (
 
 // Sources are the file hosts of an entry, in output order. The folder sources are the
 // directories data/<name>/*.json; telegram is data/telegram/*.json.
-var folderSources = []string{"mega", "drive", "pixeldrain", "dropbox", "mediafire", "catbox", "gofile"}
+var folderSources = []string{"mega", "drive", "pixeldrain", "mediafire", "catbox", "gofile"}
 
 // Entry is one version of one mod, with the links to it on every file host (empty list = none).
 type Entry struct {
@@ -18,7 +18,6 @@ type Entry struct {
 	Mega       []string `json:"mega"`
 	Drive      []string `json:"drive"`
 	Pixeldrain []string `json:"pixeldrain"`
-	Dropbox    []string `json:"dropbox"`
 	Mediafire  []string `json:"mediafire"`
 	Catbox     []string `json:"catbox"`
 	Gofile     []string `json:"gofile"`
@@ -36,8 +35,6 @@ func (e *Entry) links(source string) *[]string {
 		return &e.Drive
 	case "pixeldrain":
 		return &e.Pixeldrain
-	case "dropbox":
-		return &e.Dropbox
 	case "mediafire":
 		return &e.Mediafire
 	case "catbox":

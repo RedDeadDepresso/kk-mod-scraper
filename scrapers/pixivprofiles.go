@@ -1,6 +1,6 @@
 package scrapers
 
-// Collects Mega, Google Drive, Pixeldrain, Dropbox, MediaFire, Catbox and Gofile links from
+// Collects Mega, Google Drive, Pixeldrain, MediaFire, Catbox and Gofile links from
 // the pixiv profiles (description, homepage, social links) of the authors and files them in the
 // config of the folder scrapers (config/mega.json, ...), like the Bepis scraper (bepis.go).
 //
