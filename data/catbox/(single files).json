@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21T10:33:35",
- "count": 133,
+ "generated": "2026-12-25T10:14:00",
+ "count": 132,
  "guids": {
   "A-fan.Rietta_2_mods": {
    "1.5": [
@@ -108,11 +108,6 @@
   "EveKaczmarek.Fate.Mod": {
    "0.3.5": [
     "https://files.catbox.moe/h4n3ie.zipmod"
-   ]
-  },
-  "FGOA_BB": {
-   "1.0": [
-    "https://files.catbox.moe/h6gu5l.zipmod"
    ]
   },
   "Face Fixes2": {
