@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25T10:21:27",
- "count": 1770,
+ "generated": "2026-12-26T09:47:49",
+ "count": 1775,
  "guids": {
   "(willdie)shazhi_Dress": {
    "2": [
@@ -1121,6 +1121,14 @@
   "Cinderella - Silver Palace studio acc": {
    "1.0.0": [
     "https://t.me/c/2549022984/78973"
+   ]
+  },
+  "Cleep.ShoesCollection": {
+   "1.0": [
+    "https://t.me/c/2549022984/80085"
+   ],
+   "2.0": [
+    "https://t.me/c/2549022984/80084"
    ]
   },
   "ClukayMod_Cetol": {
@@ -7707,10 +7715,10 @@
   },
   "fissy.kalinagym.mod": {
    "1.0": [
+    "https://t.me/c/2549022984/80081",
     "https://t.me/c/2549022984/55885",
     "https://t.me/c/2549022984/47055",
-    "https://t.me/c/2549022984/32444",
-    "https://t.me/c/2549022984/28926"
+    "https://t.me/c/2549022984/32444"
    ]
   },
   "fissy.olivia.mod": {
@@ -8121,9 +8129,19 @@
     "https://t.me/c/2549022984/60878"
    ]
   },
+  "kks.backport.clothes": {
+   "1.0.3": [
+    "https://t.me/c/2549022984/80086"
+   ]
+  },
   "kks.co_bot_73": {
    "1.0": [
     "https://t.me/c/2549022984/51256"
+   ]
+  },
+  "kks.co_bra_00": {
+   "1.0.5": [
+    "https://t.me/c/2549022984/80075"
    ]
   },
   "kks.co_bra_70": {
@@ -8133,12 +8151,23 @@
   },
   "kks.co_gloves_50": {
    "1.0": [
+    "https://t.me/c/2549022984/80076",
     "https://t.me/c/2549022984/32415"
    ]
   },
   "kks.co_gloves_70": {
    "1.0.1": [
     "https://t.me/c/2549022984/3050"
+   ]
+  },
+  "kks.co_shoes_00": {
+   "1.0.1": [
+    "https://t.me/c/2549022984/80082"
+   ]
+  },
+  "kks.co_shoes_50": {
+   "1.0": [
+    "https://t.me/c/2549022984/80083"
    ]
   },
   "kks.co_shorts_70": {

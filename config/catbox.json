@@ -17,8 +17,8 @@
     {
       "name": "kknow.cc card sharing thread",
       "thread": "https://kknow.cc/threads/illusion-koikatu-card-sharing-request-thread-2-0-restart.6",
-      "thread_page": 2015,
-      "thread_last_post": 100185,
+      "thread_page": 2018,
+      "thread_last_post": 100307,
       "links": [
         "https://files.catbox.moe/o3yka3.zipmod",
         "https://files.catbox.moe/f7n4td.zipmod",
@@ -43,7 +43,6 @@
         "https://files.catbox.moe/fqpel4.zipmod",
         "https://files.catbox.moe/t45a0n.zipmod",
         "https://files.catbox.moe/e0b8y1.zipmod",
-        "https://files.catbox.moe/ipc65c.zipmod",
         "https://files.catbox.moe/ut5zrb.zipmod",
         "https://files.catbox.moe/d8maz7.zipmod",
         "https://files.catbox.moe/zwl9m0.zipmod",
@@ -67,7 +66,7 @@
       "name": "kknow.cc mod search thread",
       "thread": "https://kknow.cc/threads/illusion-koikatu-mod-search-thread.1854",
       "thread_page": 97,
-      "thread_last_post": 100137,
+      "thread_last_post": 100279,
       "links": [
         "https://files.catbox.moe/jw02qg.zipmod",
         "https://files.catbox.moe/fvocuz.zipmod",
@@ -86,7 +85,7 @@
     {
       "name": "db.bepis.moe",
       "source": "db.bepis.moe",
-      "newest_card": 404268,
+      "newest_card": 404304,
       "links": [
         "https://files.catbox.moe/5lqrle.zipmod",
         "https://files.catbox.moe/788xp2.zipmod",
@@ -175,7 +174,7 @@
     {
       "name": "pixiv",
       "source": "pixiv",
-      "newest_profile": "2026-12-25T07:13:33Z",
+      "newest_profile": "2026-12-26T06:53:24Z",
       "links": []
     }
   ]
