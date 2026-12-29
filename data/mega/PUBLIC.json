@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T03:56:25",
+ "generated": "2026-12-29T10:34:21",
  "count": 31,
  "guids": {
   "zmod.Stungun": {
@@ -109,6 +109,9 @@
   "zmod.hanging": {
    "1.0": [
     "https://mega.nz/folder/OuIFUQYD#PrhvIjxiQqBmJsodByLqmA/file/f6IBRLyI"
+   ],
+   "1.1": [
+    "https://mega.nz/folder/OuIFUQYD#PrhvIjxiQqBmJsodByLqmA/file/DiwAXRwD"
    ]
   },
   "zmod.machine": {
