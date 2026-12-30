@@ -1,0 +1,56 @@
+{
+ "generated": "2026-12-30T10:45:43",
+ "count": 10,
+ "guids": {
+  "Leprosky.BossMaid.acc": {
+   "1.0.0": [
+    "https://gofile.io/d/e3ePsATT#aabd3d31-98eb-48f5-adef-d84181af70e8"
+   ]
+  },
+  "Leprosky.BossMaid.hair": {
+   "1.0.0": [
+    "https://gofile.io/d/e3ePsATT#f69496d4-17b0-4fe4-a2fa-29e58eccad74"
+   ]
+  },
+  "Leprosky.BossMaid.head": {
+   "1.0.3": [
+    "https://gofile.io/d/e3ePsATT#f38571a8-6a2d-4321-89d9-1dd7b3c61c67"
+   ]
+  },
+  "Leprosky.BossMaid.outfit": {
+   "1.0.4": [
+    "https://gofile.io/d/e3ePsATT#d78e1c81-91bd-48ee-bfd8-cad9d8709e17"
+   ]
+  },
+  "Leprosky.Metatron.acc": {
+   "1.1.0": [
+    "https://gofile.io/d/e3ePsATT#d2227eb3-f59b-42a5-99f9-21c21f288a16"
+   ]
+  },
+  "Leprosky.Metatron.hair": {
+   "1.0.0": [
+    "https://gofile.io/d/e3ePsATT#addd52a9-cc8f-4fa4-a28d-30548547796a"
+   ]
+  },
+  "Leprosky.Metatron.head": {
+   "1.0.1": [
+    "https://gofile.io/d/e3ePsATT#bd5a9bf2-ac44-4f05-985c-a6fd915a8d8a"
+   ]
+  },
+  "Leprosky.Metatron.outfit": {
+   "1.0.3": [
+    "https://gofile.io/d/e3ePsATT#f5627af7-7003-486a-96ad-767ee5c4464a"
+   ]
+  },
+  "Leprosky.Metatron.shoes": {
+   "1.0.0": [
+    "https://gofile.io/d/e3ePsATT#87631a1a-8676-433b-9c06-83b0b00deff9"
+   ]
+  },
+  "Leprosky.Metatron.tailskirt": {
+   "1.0.0": [
+    "https://gofile.io/d/e3ePsATT#8f0e02aa-fe20-4d30-b7c7-d76c19a86de4"
+   ]
+  }
+ }
+}
