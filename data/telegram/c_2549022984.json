@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T10:50:00",
- "count": 1783,
+ "generated": "2026-12-31T10:41:58",
+ "count": 1786,
  "guids": {
   "(willdie)shazhi_Dress": {
    "2": [
@@ -3888,6 +3888,11 @@
     "https://t.me/c/2549022984/28840"
    ]
   },
+  "[Grafko]Nyasa": {
+   "1.0": [
+    "https://t.me/c/2549022984/80469"
+   ]
+  },
   "[Grafko]Parvati": {
    "1.0": [
     "https://t.me/c/2549022984/11291"
@@ -5462,6 +5467,16 @@
    "unknown": [
     "https://t.me/c/2549022984/18117",
     "https://t.me/c/2549022984/18037"
+   ]
+  },
+  "[RoastDuck]Chiyo": {
+   "1.8.0": [
+    "https://t.me/c/2549022984/80474"
+   ]
+  },
+  "[RoastDuck]Chiyo_headmod": {
+   "1.1.2": [
+    "https://t.me/c/2549022984/80475"
    ]
   },
   "[RoastDuck]Hiyuki_girl": {

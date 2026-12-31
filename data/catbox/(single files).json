@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29T10:43:03",
- "count": 129,
+ "generated": "2026-12-31T10:34:29",
+ "count": 130,
  "guids": {
   "A-fan.Rietta_2_mods": {
    "1.5": [
@@ -612,6 +612,11 @@
   "srJingliu": {
    "unknown": [
     "https://files.catbox.moe/k9ph03.zip"
+   ]
+  },
+  "stanley.e_ak12_02_da88b9": {
+   "1.0.0": [
+    "https://files.catbox.moe/wf3w3x.zipmod"
    ]
   },
   "tao": {
