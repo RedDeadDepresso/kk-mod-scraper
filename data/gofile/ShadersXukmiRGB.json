@@ -1,0 +1,17 @@
+{
+ "generated": "2027-01-01T10:58:33",
+ "count": 2,
+ "guids": {
+  "LTZ.powerover.Shader": {
+   "v1.0": [
+    "https://gofile.io/d/7KiBgSLU#e59cffec-8770-444c-9c63-45f68a9e5499"
+   ]
+  },
+  "xukmi.Shaders.VanillaPlus.Tess": {
+   "0.0.0.5": [
+    "https://gofile.io/d/7KiBgSLU#b1a51354-ee53-492c-8dc6-9977268fdb91",
+    "https://gofile.io/d/7KiBgSLU#8c3f5dbd-7fde-4296-ad9c-2f0b9d589195"
+   ]
+  }
+ }
+}
